@@ -1,0 +1,54 @@
+{
+  "left": "Umbra Multifaceted Shattered",
+  "right": "Umbra Multifaceted Shattered",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {},
+  "selections": {},
+  "talent_phases": {
+    "pre_talents": {
+      "added": [],
+      "removed": []
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [],
+      "removed": []
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    1986,
+    1986
+  ]
+}

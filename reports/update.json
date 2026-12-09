@@ -1,0 +1,25 @@
+{
+  "previous_commit": null,
+  "metadata": {
+    "schema": 1,
+    "version": "s1-3ee51000fb27dea81803",
+    "commit": "d8cae9eaba4b9225476a52bd4b85774747f4af0f",
+    "fts5": true,
+    "entities": 2309,
+    "pages": 2541,
+    "imported_at": "2026-11-26T14:27:44.747970+00:00",
+    "source": "C:\\Users\\User\\Documents\\DeepwokenCodex\\sources\\deepwoken-wiki"
+  },
+  "pages": {
+    "added": [],
+    "modified": [],
+    "removed": []
+  },
+  "entities": {
+    "added": [],
+    "modified": [],
+    "removed": []
+  },
+  "affected_builds": [],
+  "build_read_errors": []
+}

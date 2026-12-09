@@ -1,0 +1,6 @@
+{
+  "name": "deepwoken-site-tools",
+  "private": true,
+  "description": "Dependência opcional do executor determinístico",
+  "dependencies": {"playwright": "1.58.2"}
+}

@@ -1,0 +1,12 @@
+.venv/
+.local-deps/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+sources/deepwoken-wiki/
+data/deepwoken.db*
+data/metadata.json
+data/normalized/
+node_modules/
+playwright-report/
+test-results/

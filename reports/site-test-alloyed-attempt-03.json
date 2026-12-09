@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "code": "PLAYWRIGHT_MISSING",
+  "phase": "launch",
+  "retryable": true,
+  "elapsed_ms": 9,
+  "ai_calls": 0,
+  "process_ms": 154
+}

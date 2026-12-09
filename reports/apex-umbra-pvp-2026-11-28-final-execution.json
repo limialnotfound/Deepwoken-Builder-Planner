@@ -1,0 +1,25 @@
+{
+  "state": "UNVERIFIED",
+  "exit_code": 4,
+  "multifaceted_request": true,
+  "post_cards": 36,
+  "date": "2026-11-28",
+  "command": "deepwoken validate builds/pvp/apex-umbra-pvp-2026-11-28.json",
+  "multifaceted_variant": true,
+  "pre_cards": 14,
+  "knowledge_version": "s1-2ad133d0b7c3ff862779",
+  "counts": [
+    {
+      "Name": "PASS",
+      "Count": 329
+    },
+    {
+      "Name": "UNKNOWN",
+      "Count": 10
+    },
+    {
+      "Name": "WARNING",
+      "Count": 2
+    }
+  ]
+}

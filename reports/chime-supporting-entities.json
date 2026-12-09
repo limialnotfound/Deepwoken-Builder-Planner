@@ -1,0 +1,658 @@
+[
+  {
+    "id": "talent:shadow-overflow",
+    "name": "Shadow Overflow",
+    "category": "talent",
+    "subcategory": "Darksiphon",
+    "aliases": [],
+    "description": "Extra ether stolen with mantras _[sic_] are exerted as dark energy, damaging and absorbing ether from those nearby.",
+    "original": "-   **Shadow Overflow** \\[Common Talent\\] - Extra ether stolen with mantras \\[_[sic](https://en.wikipedia.org/wiki/sic)_\\] are exerted as dark energy, damaging and absorbing ether from those nearby.\n    -   Has a 4 second cooldown.\n    -   Deals 5 Shadowcast damage around you in a small aoe from the target you hit.  \n        \n    -   Prerequisites: [Dark God](#dark-god), 55 Shadowcast  \n        \n    -   Tags: \\[Shadowcast\\]",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Darksiphon"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "[Dark God](#dark-god), 55 Shadowcast",
+      "expr": {
+        "op": "and",
+        "key": null,
+        "value": null,
+        "args": [
+          {
+            "op": "entity",
+            "key": "talent:dark-god",
+            "value": null,
+            "args": []
+          },
+          {
+            "op": "min",
+            "key": "Shadowcast",
+            "value": 55,
+            "args": []
+          }
+        ]
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "Shadowcast"
+    ],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "Extra ether stolen with mantras _[sic_] are exerted as dark energy, damaging and absorbing ether from those nearby."
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:bulldozer",
+    "name": "_Bulldozer_",
+    "category": "talent",
+    "subcategory": "Raging Bull",
+    "aliases": [],
+    "description": "Enemies you flourish into a wall have a chance of breaking the wall and are guard broken on impact.",
+    "original": "-   _Bulldozer_ \\[Rare Talent, Strength\\] - Enemies you flourish into a wall have a chance of breaking the wall and are guard broken on impact.\n    -   This has a 50% chance to break destructible objects when you flourish people into them.\n    -   Prerequisite: 25 Strength\n    -   Mutual Exclusives: Dazing Finisher",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Raging Bull"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "25 Strength",
+      "expr": {
+        "op": "min",
+        "key": "Strength",
+        "value": 25,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [
+      "talent:dazing-finisher"
+    ],
+    "tags": [],
+    "fields": {
+      "rarity": "Rare Talent",
+      "effect": "Enemies you flourish into a wall have a chance of breaking the wall and are guard broken on impact.",
+      "mutual exclusives": "Dazing Finisher"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:going-nowhere",
+    "name": "_Going Nowhere_",
+    "category": "talent",
+    "subcategory": "Pursuer",
+    "aliases": [],
+    "description": "When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)",
+    "original": "-   _Going Nowhere_ \\[Rare Talent, Strength, Agility\\] - When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)\n    -   When an enemy dodges your attack, halts their momentum and disables their ability to sprint for 1 second.\n    -   Prerequisites: 25 Strength, 25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Pursuer"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "25 Strength, 25 Agility",
+      "expr": {
+        "op": "and",
+        "key": null,
+        "value": null,
+        "args": [
+          {
+            "op": "min",
+            "key": "Strength",
+            "value": 25,
+            "args": []
+          },
+          {
+            "op": "min",
+            "key": "Agility",
+            "value": 25,
+            "args": []
+          }
+        ]
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "rarity": "Rare Talent",
+      "effect": "When enemies dodge your attacks, their momentum is killed and they're briefly prevented from sprinting. (+6 Passive Agility)"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:concussive-force",
+    "name": "Concussive Force",
+    "category": "talent",
+    "subcategory": "Duelist",
+    "aliases": [],
+    "description": "Enemies you knocked remain downed longer than usual.",
+    "original": "-   **Concussive Force** \\[Common Talent\\] - Enemies you knocked remain downed longer than usual.\n    -   Enemies remain knocked [Unconscious](Status_Effects.md#unconscious) for 15 seconds instead of 10.  \n        \n    -   Prerequisites: 15 Strength  \n        \n    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Blackleaf Helm](Blackleaf_Helm.md) and [Gladiator Helm](Gladiator_Helm.md)  \n        \n    -   Tags: \\[Strength\\]",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "15 Strength",
+      "expr": {
+        "op": "min",
+        "key": "Strength",
+        "value": 15,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "Strength"
+    ],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "Enemies you knocked remain downed longer than usual."
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:steady-footing",
+    "name": "Steady Footing",
+    "category": "talent",
+    "subcategory": "Acrobat",
+    "aliases": [],
+    "description": "You're much more resistant to being pushed around. (+5 Carry Load, +2 Passive Agility)",
+    "original": "-   **Steady Footing** \\[Common Talent\\] - You're much more resistant to being pushed around. (+5 Carry Load, +2 Passive Agility)\n    -   Reduces knockback the user takes by 20%. (stacks with other sources of knockback resistance, including Anchor [Pips](Equipment.md))\n        -   This effect allows opponents to easier combo off of attacks that knock the user back, causing it to be **not recommended** outside PvE.\n    -   Removes ice's bonus slide distance, but **does not** affect the lowered friction when moving on ice.\n        -   This is a considerable downside to [Frostdraw](Frostdraw.md) users, as there is no upside to this effect, it is **not recommended**.  \n            \n    -   Prerequisites: 10 Strength, 10 Agility  \n        \n    -   The following [Equipment](Equipment.md) and [Outfit](Outfits.md) items grant this Talent when equipped: [Fur Parka](Fur_Parka.md)  \n        \n    -   Tags: \\[Strength\\] \\[Agility\\] \\[+Carry Load\\] \\[+Passive Agility\\]",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Acrobat"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "10 Strength, 10 Agility",
+      "expr": {
+        "op": "and",
+        "key": null,
+        "value": null,
+        "args": [
+          {
+            "op": "min",
+            "key": "Strength",
+            "value": 10,
+            "args": []
+          },
+          {
+            "op": "min",
+            "key": "Agility",
+            "value": 10,
+            "args": []
+          }
+        ]
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "Strength",
+      "Agility",
+      "+Carry Load",
+      "+Passive Agility"
+    ],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "You're much more resistant to being pushed around. (+5 Carry Load, +2 Passive Agility)"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:sunken-predator",
+    "name": "Sunken Predator",
+    "category": "talent",
+    "subcategory": "Apex Predator",
+    "aliases": [],
+    "description": "Enemies you hit in the water or the depths have their speed buffs nullified and are slowed. (+1 Passive Agility)",
+    "original": "-   **Sunken Predator** \\[Common Talent\\] - Enemies you hit in the water or the depths have their speed buffs nullified and are slowed. (+1 Passive Agility)\n    -   Monsters are greatly slowed for a few seconds and can be frozen in place with enough hits.\n    -   Players are only slowed a little bit, and for less time as well.  \n        \n    -   Prerequisites: [Power](Power.md) 11  \n        \n    -   Tags: \\[+Passive Agility\\] \\[Debuff\\] \\[Slow\\]",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Apex Predator"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "[Power](Power.md) 11",
+      "expr": {
+        "op": "min",
+        "key": "Power",
+        "value": 11,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "+Passive Agility",
+      "Debuff",
+      "Slow"
+    ],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "Enemies you hit in the water or the depths have their speed buffs nullified and are slowed. (+1 Passive Agility)"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:grasp-on-reality",
+    "name": "Grasp on Reality",
+    "category": "talent",
+    "subcategory": "Sturdy Resolve",
+    "aliases": [],
+    "description": "Damage taken from insanity is reduced.",
+    "original": "-   Grasp on Reality \\[Common Talent, Fortitude, Willpower\\] - Damage taken from insanity is reduced.\n    -   Reduce damage taken from the Tier 2 insanity effect, Scratching.\n    -   Prerequisites: 25 Fortitude, 5 Willpower\n    -   The [Celtor Commander Helm](Celtor_Commander_Helm.md) equipment has this Talent.",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Sturdy Resolve"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "25 Fortitude, 5 Willpower",
+      "expr": {
+        "op": "and",
+        "key": null,
+        "value": null,
+        "args": [
+          {
+            "op": "min",
+            "key": "Fortitude",
+            "value": 25,
+            "args": []
+          },
+          {
+            "op": "min",
+            "key": "Willpower",
+            "value": 5,
+            "args": []
+          }
+        ]
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "Damage taken from insanity is reduced."
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:termite",
+    "name": "Termite",
+    "category": "talent",
+    "subcategory": "Survival Kit",
+    "aliases": [],
+    "description": "You can eat things most would consider inedible. (+3 Health)",
+    "original": "-   Termite \\[Common Talent, Unlockable Talent, Fortitude, Willpower\\] - You can eat things most would consider inedible. (+3 Health)\n    -   Allows user to eat [Sticks](Stick.md), [Bamboo](Bamboo_Bundle.md), [Beeswax](Beeswax.md), [Coral](Alestrian_Coral.md), [Spider Eggs](Spider_Egg.md), [Pristine Lotus](Pristine_Lotus.md), and every [Ore](Ores.md).\n    -   Unlock requirement: Wipe with the Iron Gut Talent (can't be given by armor)\n    -   Prerequisites: 20 Fortitude, 10 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Survival Kit"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "20 Fortitude, 10 Willpower",
+      "expr": {
+        "op": "and",
+        "key": null,
+        "value": null,
+        "args": [
+          {
+            "op": "min",
+            "key": "Fortitude",
+            "value": 20,
+            "args": []
+          },
+          {
+            "op": "min",
+            "key": "Willpower",
+            "value": 10,
+            "args": []
+          }
+        ]
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "rarity": "Common Talent",
+      "effect": "You can eat things most would consider inedible. (+3 Health)"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "talent:champion-s-regalia",
+    "name": "Champion's Regalia",
+    "category": "talent",
+    "subcategory": "Champion",
+    "aliases": [],
+    "description": "Flourishing an opponent grants you +50% posture damage on Basic Attacks for 10 seconds.",
+    "original": "-   **Champion's Regalia** \\[Rare Talent\\] - Flourishing an opponent grants you +50% posture damage on Basic Attacks for 10 seconds.\n    -   Indicated by a gold shaded outline on your character.\n    -   Does not work on non-humanoid NPCs.  \n        \n    -   Prerequisites: 25 Strength  \n        \n    -   Tags: \\[Strength\\] \\[Flourish\\] \\[Posture Damage Buff\\]",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Champion"
+    },
+    "requirements": {
+      "state": "verified",
+      "raw": "25 Strength",
+      "expr": {
+        "op": "min",
+        "key": "Strength",
+        "value": 25,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "Strength",
+      "Flourish",
+      "Posture Damage Buff"
+    ],
+    "fields": {
+      "rarity": "Rare Talent",
+      "effect": "Flourishing an opponent grants you +50% posture damage on Basic Attacks for 10 seconds."
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "parsed",
+    "modes": []
+  },
+  {
+    "id": "boon:scrapper",
+    "name": "Scrapper",
+    "category": "boon",
+    "subcategory": null,
+    "aliases": [],
+    "description": "You gain an extra Ace every other Whisper roll.",
+    "original": "You gain an extra Ace every other Whisper roll.\nEvery other Mantra hand from leveling grants an additional Ace, granting +6 Aces by the time you reach Power 20.\nGrants an Ace at Powers 4, 8, 10, 14, 18, and 20.\n1 Boon Point",
+    "source": {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Boons"
+    },
+    "requirements": {
+      "state": "none",
+      "raw": null,
+      "expr": {
+        "op": "true",
+        "key": null,
+        "value": null,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "effect": "Every other Mantra hand from leveling grants an additional Ace, granting +6 Aces by the time you reach Power 20.",
+      "cost": "1 Boon Point",
+      "availability": "Base"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "partial",
+    "modes": [
+      "Pathfinder"
+    ]
+  },
+  {
+    "id": "boon:steadfast",
+    "name": "Steadfast",
+    "category": "boon",
+    "subcategory": null,
+    "aliases": [],
+    "description": "Your armor retains more durability when attacked.",
+    "original": "Your armor retains more durability when attacked.\nReduces the amount of armor durability lost from being hit by 25%.\nStacks multiplicatively with other armor durability damage reduction sources like Armor Conserver, Bulletproof, and the Armorer's Ring.\n1 Boon Point",
+    "source": {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Boons"
+    },
+    "requirements": {
+      "state": "none",
+      "raw": null,
+      "expr": {
+        "op": "true",
+        "key": null,
+        "value": null,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "effect": "Reduces the amount of armor durability lost from being hit by 25%.",
+      "cost": "1 Boon Point",
+      "availability": "Base"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "partial",
+    "modes": [
+      "Pathfinder"
+    ]
+  },
+  {
+    "id": "flaw:squeamish",
+    "name": "Squeamish",
+    "category": "flaw",
+    "subcategory": null,
+    "aliases": [
+      "Blind",
+      "Disgraced",
+      "Fugitive",
+      "Restless",
+      "Tarnished",
+      "Vacant",
+      "Wishbound"
+    ],
+    "description": "Having to physically take the life of another makes you lose stomach.",
+    "original": "Having to physically take the life of another makes you lose stomach.\nLose around 2-3% of your stomach meter when manually gripping NPCs or players.\nEffectively disabled with the Carnivore Talent. Can also be circumvented by gripping your opponent via other means like drowning or burning.\n1 Boon Point",
+    "source": {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Flaws"
+    },
+    "requirements": {
+      "state": "none",
+      "raw": null,
+      "expr": {
+        "op": "true",
+        "key": null,
+        "value": null,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "effect": "Lose around 2-3% of your stomach meter when manually gripping NPCs or players.",
+      "cost": "1 Boon Point",
+      "availability": "Base"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "partial",
+    "modes": [
+      "Pathfinder"
+    ]
+  },
+  {
+    "id": "flaw:obvious",
+    "name": "Obvious",
+    "category": "flaw",
+    "subcategory": null,
+    "aliases": [
+      "Blind",
+      "Disgraced",
+      "Fugitive",
+      "Restless",
+      "Tarnished",
+      "Vacant",
+      "Wishbound"
+    ],
+    "description": "Enemies detect you more easily.",
+    "original": "Enemies detect you more easily.\nGrants -20% stealth, meaning Monsters and other NPCs can detect you at a further distance.\nN/A\n1 Boon Point",
+    "source": {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Flaws"
+    },
+    "requirements": {
+      "state": "none",
+      "raw": null,
+      "expr": {
+        "op": "true",
+        "key": null,
+        "value": null,
+        "args": []
+      }
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [],
+    "fields": {
+      "effect": "Grants -20% stealth, meaning Monsters and other NPCs can detect you at a further distance.",
+      "cost": "1 Boon Point",
+      "availability": "Base"
+    },
+    "bonuses": null,
+    "status": "current",
+    "confidence": "partial",
+    "modes": [
+      "Pathfinder"
+    ]
+  },
+  {
+    "id": "murmur:murmur-ardour",
+    "name": "Murmur: Ardour",
+    "category": "murmur",
+    "subcategory": null,
+    "aliases": [
+      "Ardour",
+      "Ardour Scream"
+    ],
+    "description": "Murmur: Ardour is one of the 3 Murmurs that, when active, increases outgoing M1 posture damage by 20% and reduces incoming posture damage by 15%. Additionally, light attacks gain a 2.5% damage multiplier with base Ardour, increased to 5% when using the Soulbreaker oath. Guardbreaking an opponent with an M1 while Ardour is active grants that attack an additional 15% damage multiplier.\n\nBy default, it drains a large amount of Ether when used; however, at Power 18 the ether cost is low enough for your ether regen to overpower it, but it will still be slow. At Power 20, activation of the Murmur will be free and your Ether regen won't be affected.\n\nFor a more detailed view on Ardour, see the lore.",
+    "original": "# Murmur: Ardour\n\n| Murmur: Ardour | |\n|---|---|\n\n“ An application of the Song that enables one to channel the Murmur into raw strength. ”\n\n― Card description\n\n## Overview\n\n**Murmur: Ardour** is one of the 3 [Murmurs](Murmur.md) that, when active, increases outgoing M1 posture damage by 20% and reduces incoming posture damage by 15%. Additionally, light attacks gain a 2.5% damage multiplier with base Ardour, increased to 5% when using the [Soulbreaker](Oath%253A_Soulbreaker.md) oath. Guardbreaking an opponent with an M1 while Ardour is active grants that attack an additional 15% damage multiplier.\n\nBy default, it drains a large amount of [Ether](Ether.md) when used; however, at Power 18 the ether cost is low enough for your ether regen to overpower it, but it will still be slow. At Power 20, activation of the Murmur will be free and your Ether regen won't be affected.\n\nFor a more detailed view on Ardour, see the [lore](Glossary.md#whispers-of-ardour).\n\n### Ardour Scream\n\n“ Amplify your shout into a scream using Ardour, dominating weaker foes. (Hold H and release.) ”\n\n― Card description\n\n**Ardour Scream** is a Common [Talent](Talents.md) in the \"Murmur\" category that can be obtained when the user has **Murmur: Ardour**, 15 Strength, and 40 willpower. Alternatively this Talent is granted to you upon obtaining the [Soulbreaker](Oath%253A_Soulbreaker.md) Oath or the [Broodplate](Broodplate_Helmet.md) set Talent\n\nWhen activated, you let out a scream, applying the Ardour Scream status effect to targets in a large AoE. Affected targets take 1.5x posture damage and 12.5% more damage and are forced out of Tacet. This ability does not scale on Power, always draining all of your Ether. Ardour Scream can only be used if you are at 100% Ether, unless you have [Soulbreaker](Oath%253A_Soulbreaker.md), in which case it can be used at a minimum of 40% Ether. Ardour Scream grants a +12.5% damage and posture damage modifier to the attacks targeting the opponent affected by Ardour Scream, it does **not** make them take increased damage/posture damage by lowering their defenses; Ardour Scream **cannot bypass the damage modifier or posture damage modifier caps**.\n\n## Obtainment\n\n#### Method One - Serpent Slayer\n\nDefeat the [Dread Serpent](Dread_Serpent.md) either by randomly encountering it in the [Voidsea](Voidsea.md) or summoning it with a [Ardour Manifestation](Ardour_Manifestation.md).\n\n#### Method Two - World Serpent\n\nDefeat the [The Doom of Caeranthil](The_Doom_of_Caeranthil.md) by randomly encountering it in the Etrean Luminant as a [World Event](World_Events.md)\n\n#### Method Three - The Old Stranger\n\nEncounter the [Old Stranger](Old_Stranger.md) on a dinghy and assist them by giving them a refreshing drink such as a [canteen](Canteen.md) containing fresh water (you can use ocean water if you have a [Purifying Ring](Purifying_Ring.md) equipped), the [Condensation Drip](Talents.md#cryomancer) Talent, or [Redd Juice](Redd_Juice.md).\n\n#### Method Four - Obtain [Soulbreaker](Oath%253A_Soulbreaker.md)\n\nObtaining the [Soulbreaker](Oath%253A_Soulbreaker.md) [Oath](Oaths.md) will instantly grant you Ardour as well as Ardour Scream.",
+    "source": {
+      "title": "Murmur: Ardour",
+      "url": "https://deepwoken.fandom.com/wiki/Murmur%3A_Ardour",
+      "path": "index/Murmur%3A_Ardour.md",
+      "revision": 235609,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    "requirements": {
+      "state": "unknown",
+      "raw": null,
+      "expr": null
+    },
+    "usage": null,
+    "maintenance": null,
+    "incompatible": [],
+    "tags": [
+      "Murmurs"
+    ],
+    "fields": {},
+    "bonuses": null,
+    "status": "current",
+    "confidence": "partial",
+    "modes": []
+  }
+]

@@ -1,0 +1,465 @@
+{
+  "version": 3,
+  "createdAt": "2026-11-26T23:00:28.160Z",
+  "updatedAt": "2026-11-26T23:11:30.537Z",
+  "author": {
+    "id": "redacted",
+    "verifiedId": "redacted",
+    "name": "redacted"
+  },
+  "stats": {
+    "buildName": "Umbra Multifaceted — Chime 1v1",
+    "traits": {
+      "Vitality": 0,
+      "Erudition": 0,
+      "Proficiency": 0,
+      "Songchant": 0
+    },
+    "traitsPoints": 12,
+    "buildDescription": "Planejamento teórico Chime 1v1. Multifaceted ativo: 320 pontos livres +10 Shadowcast inicial =330; Khan mantém Versatile para Shattered Katana em 87 MED. UNVERIFIED: 301 PASS, 10 UNKNOWN, 2 WARNING. Shrine P10 estimado: pré 1 STR/90 FTD/40 AGL/0 INT/30 WIL/1 CHA/1 MED/12 SDW; pós18/65/18/0/18/18/18/18. Fortitude Unbound antes; Medium Weapon e Shadowcast Unbound depois. Todas as cartas, quests, estrelas e pips são planejados. Três vitórias de Bladeharper para Palm Strike/Decimate e talentos do Oath. RA final10%; Ghost~1s; Dark Rift não soma proteções. Shadow Gun/Eruption/Rising Shadow/Assault Lv5; Reinforce Lv4. Blue Gems exceto Rising Shadow Bloodless. Progressão: cartas pré antes do Shrine, 25 STR/AGL/CHA e40SDW, depois60SDW,75MED e Oath, Unbounds e finais. Base s1-2ad133d0b7c3ff862779. Echoes235045; Talents235773; Bladeharper234121; Shattered Katana234340; Equipment235178. Sem testes de combate ou prova de META.",
+    "points": 0,
+    "pointSpent": 330,
+    "meta": {
+      "Origin": "Castaway",
+      "Oath": "Bladeharper",
+      "Outfit": "Black Diver",
+      "Race": "Khan",
+      "Murmur": "Ardour",
+      "Bell": "None"
+    },
+    "buildAuthor": "",
+    "flaw1": "Squeamish",
+    "flaw2": "Obvious",
+    "flaw3": "None",
+    "pointsUntilNextPower": 0,
+    "power": 20,
+    "boon1": "Scrapper",
+    "boon2": "Steadfast"
+  },
+  "attributes": {
+    "weapon": {
+      "Light Wep.": 0,
+      "Medium Wep.": 87,
+      "Heavy Wep.": 0
+    },
+    "attunement": {
+      "Thundercall": 0,
+      "Frostdraw": 0,
+      "Shadowcast": 80,
+      "Galebreathe": 0,
+      "Ironsing": 0,
+      "Flamecharm": 0,
+      "Bloodrend": 0
+    },
+    "base": {
+      "Charisma": 25,
+      "Intelligence": 0,
+      "Agility": 25,
+      "Willpower": 18,
+      "Strength": 30,
+      "Fortitude": 65
+    }
+  },
+  "content": {
+    "mantraModifications": {
+      "Shadow Gun": {
+        "gem": "Blue"
+      },
+      "Shadow Eruption": {
+        "gem": "Blue"
+      },
+      "Rising Shadow": {
+        "gem": "Bloodless"
+      },
+      "Palm Strike": {},
+      "Decimate": {},
+      "Shadow Assault": {
+        "gem": "Blue"
+      },
+      "Reinforce": {
+        "gem": "Blue"
+      }
+    },
+    "notes": ""
+  },
+  "meta": {
+    "votes": {
+      "up": 0,
+      "down": 0,
+      "voters": {}
+    },
+    "views": 3,
+    "tags": [],
+    "saved": 0,
+    "visibility": "private",
+    "private": true,
+    "comments": {
+      "count": 0,
+      "lastActivity": null
+    }
+  },
+  "talents": [
+    "Justicar Whistle",
+    "Versatile",
+    "Oath: Bladeharper",
+    "Shadowcaster",
+    "Battle Tendency",
+    "Braced Collapse",
+    "Martyr",
+    "Moving Fortress",
+    "Old Habits Die Hard",
+    "Perseverance",
+    "Risky Moves",
+    "Scaredy Cat",
+    "Swift Rebound",
+    "Evasive Expert",
+    "Reinforced Armor",
+    "Ghost",
+    "Disbelief",
+    "Grasp on Reality",
+    "Carnivore",
+    "Charismatic Cast",
+    "Dark God",
+    "Dark Hours",
+    "Endurance Runner",
+    "Exoskeleton",
+    "Fear the Dark",
+    "Precise Swing",
+    "Singularity",
+    "Speed Demon",
+    "Spine Cutter",
+    "To The Finish",
+    "Ready or Not",
+    "Dark Rift",
+    "Dark Synergy",
+    "Grand Feast",
+    "Tough Love",
+    "Thresher Claws",
+    "Wyvern's Claw",
+    "Defensive Reprisal",
+    "Down to your Level",
+    "Blade Dancer",
+    "Fast Blade",
+    "Speed Emission",
+    "Matador",
+    "Armor Conserver",
+    "Padded Armor",
+    "Concussion",
+    "Lasting Sorrow",
+    "Shadow Overflow",
+    "Bulldozer",
+    "Going Nowhere",
+    "Steady Footing",
+    "Champion's Regalia",
+    "Strong Stern",
+    "Termite",
+    "Float Like a Butterfly",
+    "Lithe Step",
+    "Reveal",
+    "Soaring Storm",
+    "Untouchable",
+    "Shadowcast Unbounded",
+    "Adept Shadowcaster",
+    "Expert Shadowcaster",
+    "Master Shadowcaster"
+  ],
+  "weapons": "Shattered Katana",
+  "enchant": "Detonation",
+  "motif": "",
+  "thumbnail": "",
+  "weaponStars": {
+    "count": 3,
+    "mod": "DMG%"
+  },
+  "preShrine": {
+    "weapon": {
+      "Light Wep.": 0,
+      "Medium Wep.": 1,
+      "Heavy Wep.": 0
+    },
+    "attunement": {
+      "Thundercall": 0,
+      "Frostdraw": 0,
+      "Shadowcast": 12,
+      "Galebreathe": 0,
+      "Ironsing": 0,
+      "Flamecharm": 0,
+      "Bloodrend": 0
+    },
+    "base": {
+      "Charisma": 1,
+      "Intelligence": 0,
+      "Agility": 40,
+      "Willpower": 30,
+      "Strength": 1,
+      "Fortitude": 90
+    }
+  },
+  "favoritedTalents": [],
+  "mantras": [
+    "Shadow Gun",
+    "Shadow Eruption",
+    "Rising Shadow",
+    "Palm Strike",
+    "Decimate",
+    "Shadow Assault",
+    "Reinforce"
+  ],
+  "postShrine": {
+    "weapon": {
+      "Light Wep.": 0,
+      "Medium Wep.": 18,
+      "Heavy Wep.": 0
+    },
+    "attunement": {
+      "Thundercall": 0,
+      "Frostdraw": 0,
+      "Shadowcast": 18,
+      "Galebreathe": 0,
+      "Ironsing": 0,
+      "Flamecharm": 0,
+      "Bloodrend": 0
+    },
+    "base": {
+      "Charisma": 18,
+      "Intelligence": 0,
+      "Agility": 18,
+      "Willpower": 18,
+      "Strength": 18,
+      "Fortitude": 65
+    }
+  },
+  "preMastery": {},
+  "postMastery": {},
+  "equipment": {
+    "Head": {
+      "name": "Aegis of Enmity",
+      "qualityStars": 3,
+      "pips": [
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Physical Armor"
+        }
+      ],
+      "enchant": "Drowned"
+    },
+    "Arms": {
+      "name": "Bastions of Enmity",
+      "qualityStars": 3,
+      "pips": [
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Physical Armor"
+        }
+      ],
+      "enchant": "Entanglement"
+    },
+    "Legs": {
+      "name": "Wartreads of Enmity",
+      "qualityStars": 3,
+      "pips": [
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Legendary",
+          "stat": "Ether"
+        }
+      ],
+      "enchant": "Multiplicity"
+    },
+    "Torso": {
+      "name": "Warmaster's Medallion",
+      "qualityStars": 2,
+      "pips": [
+        {
+          "rarity": "Legendary",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Health"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        }
+      ],
+      "enchant": ""
+    },
+    "Face": {
+      "name": "Hivelord Mask",
+      "qualityStars": 2,
+      "pips": [
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Sanity"
+        }
+      ],
+      "enchant": ""
+    },
+    "Earrings": {
+      "name": "Dark Pearls",
+      "qualityStars": 2,
+      "pips": [
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        },
+        {
+          "rarity": "Rare",
+          "stat": "Ether"
+        }
+      ],
+      "enchant": ""
+    },
+    "Rings": [
+      {
+        "name": "Moon Ring",
+        "qualityStars": 2,
+        "pips": [
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Posture"
+          }
+        ],
+        "enchant": ""
+      },
+      {
+        "name": "Waning Ring",
+        "qualityStars": 2,
+        "pips": [
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Posture"
+          }
+        ],
+        "enchant": ""
+      },
+      {
+        "name": "Dawnfist's Ring",
+        "qualityStars": 2,
+        "pips": [
+          {
+            "rarity": "Legendary",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Posture"
+          }
+        ],
+        "enchant": ""
+      },
+      {
+        "name": "Maestro's Ring",
+        "qualityStars": 2,
+        "pips": [
+          {
+            "rarity": "Legendary",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Health"
+          },
+          {
+            "rarity": "Rare",
+            "stat": "Posture"
+          }
+        ],
+        "enchant": ""
+      }
+    ]
+  },
+  "multifaceted": true
+}

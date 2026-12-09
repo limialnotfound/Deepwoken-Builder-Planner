@@ -1,0 +1,439 @@
+{
+  "multifaceted": true,
+  "name": "Apex Umbra PvP 2026-11-28",
+  "kind": "pvp",
+  "description": "PvP para Chime 1v1: pressão de Shattered Katana, controle de Ether de Shadowcast e janelas de True Strength. Planejamento teórico; meta contemporâneo não certificado.",
+  "playstyle": "Aplicar Charm com Mantras, alternar M1/feint/critical e punir com Palm Strike/Decimate; reservar Ether para defesa, usar Reveal em janelas seguras.",
+  "advantages": [
+    "30% PEN inata e critical multihit com M1 tag",
+    "Controle de Ether, Charm e Dark Rift",
+    "90 Medium Weapon sem depender de Versatile"
+  ],
+  "disadvantages": [
+    "0 Intelligence exige gestão de Ether",
+    "Reinforced Armor reduzida a 11,6%; Ghost dura cerca de 1 s",
+    "Shrine estimado, cartas e quests não confirmadas; patches locais até 31/10/2026"
+  ],
+  "objectives": {
+    "damage": 8,
+    "hp": 7,
+    "pen": 7,
+    "resistance": 8,
+    "mobility": 5,
+    "efficiency": 5
+  },
+  "request": {
+    "multifaceted": true,
+    "name": "Apex PvP Shattered 2026-11-28",
+    "kind": "pvp",
+    "race": "Khan",
+    "origin": "Castaway",
+    "oath": "Bladeharper",
+    "weapon": "Shattered Katana",
+    "attunements": [
+      "Shadowcast"
+    ],
+    "talents": [
+      "Exoskeleton",
+      "To The Finish",
+      "Spine Cutter",
+      "Tough Love",
+      "Dark God",
+      "Dark Rift",
+      "Singularity",
+      "Fear the Dark",
+      "Dark Synergy",
+      "talent:speed-demon"
+    ],
+    "pre_talents": [
+      "Reinforced Armor",
+      "Ghost"
+    ],
+    "post_talents": [],
+    "mantras": [
+      "Shadow Gun",
+      "Shadow Eruption",
+      "Rising Shadow",
+      "Shadow Assault",
+      "Reinforce"
+    ],
+    "preferred_talents": [
+      "Reinforced Armor"
+    ],
+    "required": {},
+    "forbidden": [
+      "Observation",
+      "Safety Dance",
+      "Elemental Mentalist",
+      "Narcissist",
+      "Sightless Still",
+      "Berserk",
+      "Conditioned Runner"
+    ],
+    "shrine": "require",
+    "mode": "Pathfinder",
+    "weights": {
+      "hp": 7,
+      "resistance": 8,
+      "damage": 8,
+      "pen": 7,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    "minimum": {
+      "Strength": 25,
+      "Fortitude": 65,
+      "Agility": 25,
+      "Charisma": 25,
+      "Medium Weapon": 90,
+      "Shadowcast": 80
+    },
+    "maximum": {
+      "Light Weapon": 0,
+      "Heavy Weapon": 0
+    },
+    "facts": {},
+    "traits": {
+      "Vitality": 6,
+      "Proficiency": 3,
+      "Erudition": 3
+    },
+    "mantra_modifiers": {}
+  },
+  "mode": "Pathfinder",
+  "power": 20,
+  "race": "Khan",
+  "origin": "Castaway",
+  "oath": "Oath: Bladeharper",
+  "attunements": [
+    "Shadowcast"
+  ],
+  "weapon": "Shattered Katana",
+  "enchantment": "Detonation",
+  "resonance": null,
+  "murmur": "Ardour",
+  "initial": {
+    "Strength": 0,
+    "Fortitude": 0,
+    "Agility": 0,
+    "Intelligence": 0,
+    "Willpower": 0,
+    "Charisma": 0,
+    "Light Weapon": 0,
+    "Medium Weapon": 0,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 10,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "final": {
+    "Strength": 25,
+    "Fortitude": 67,
+    "Agility": 25,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 25,
+    "Light Weapon": 0,
+    "Medium Weapon": 90,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 80,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "shrine": {
+    "pre": {
+      "Strength": 1,
+      "Fortitude": 90,
+      "Agility": 40,
+      "Intelligence": 0,
+      "Willpower": 30,
+      "Charisma": 1,
+      "Light Weapon": 0,
+      "Medium Weapon": 1,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 11,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "post": {
+      "Strength": 18,
+      "Fortitude": 65,
+      "Agility": 18,
+      "Intelligence": 0,
+      "Willpower": 18,
+      "Charisma": 18,
+      "Light Weapon": 0,
+      "Medium Weapon": 18,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 18,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "power": 10,
+    "knowledge": 10,
+    "oath": null,
+    "prior_uses": 0,
+    "mode": "Pathfinder"
+  },
+  "talents": [],
+  "pre_talents": [
+    "Battle Tendency",
+    "Braced Collapse",
+    "Martyr",
+    "Moving Fortress",
+    "Old Habits Die Hard",
+    "Perseverance",
+    "Risky Moves",
+    "Scaredy Cat",
+    "Swift Rebound",
+    "Evasive Expert",
+    "Reinforced Armor",
+    "Ghost",
+    "Disbelief",
+    "Grasp on Reality"
+  ],
+  "post_talents": [
+    "Carnivore",
+    "Charismatic Cast",
+    "Dark God",
+    "Dark Hours",
+    "Endurance Runner",
+    "Exoskeleton",
+    "Fear the Dark",
+    "Precise Swing",
+    "Singularity",
+    "_Speed Demon_",
+    "Spine Cutter",
+    "To The Finish",
+    "Ready or Not",
+    "Dark Rift",
+    "Dark Synergy",
+    "Grand Feast",
+    "Tough Love",
+    "Thresher Claws",
+    "Wyvern's Claw",
+    "Defensive Reprisal",
+    "Down to your Level",
+    "Blade Dancer",
+    "Fast Blade",
+    "Speed Emission",
+    "Matador",
+    "Armor Conserver",
+    "Padded Armor",
+    "Concussion",
+    "Lasting Sorrow",
+    "Shadow Overflow",
+    "talent:bulldozer",
+    "talent:going-nowhere",
+    "Steady Footing",
+    "Champion's Regalia",
+    "Strong Stern",
+    "Termite"
+  ],
+  "recommended": [],
+  "optional": [],
+  "alternatives": [
+    "Alloyed: 30 STR / 77 FTD / 25 AGL / 18 WIL / 25 CHA / 75 MED / 80 SDW; mais defesa, menos PEN inata e outro critical.",
+    "Steel: mais atributos físicos; perde dreno e Dark Rift."
+  ],
+  "mantras": [
+    "Shadow Gun",
+    "Shadow Eruption",
+    "Rising Shadow",
+    "Shadow Assault",
+    "Reinforce"
+  ],
+  "mantra_modifiers": {
+    "Shadow Gun": [
+      "Blue Gem"
+    ],
+    "Shadow Eruption": [
+      "Blue Gem"
+    ],
+    "Rising Shadow": [
+      "Bloodless Gem"
+    ],
+    "Shadow Assault": [
+      "Blue Gem"
+    ],
+    "Reinforce": [
+      "Blue Gem"
+    ]
+  },
+  "equipment": [
+    "Aegis of Enmity",
+    "Bastions of Enmity",
+    "Wartreads of Enmity",
+    "Hivelord Mask",
+    "Warmaster's Medallion",
+    "Dark Pearls",
+    "Moon Ring",
+    "Waning Ring",
+    "Dawnfist's Ring",
+    "Maestro's Ring"
+  ],
+  "armor": "Black Diver",
+  "traits": {
+    "Vitality": 6,
+    "Proficiency": 3,
+    "Erudition": 3
+  },
+  "boons": [
+    "Scrapper",
+    "Steadfast"
+  ],
+  "flaws": [
+    "Squeamish",
+    "Obvious"
+  ],
+  "fighting_style": null,
+  "facts": {},
+  "unbound": [],
+  "progression": [
+    {
+      "phase": "initial",
+      "attributes": {
+        "Strength": 0,
+        "Fortitude": 0,
+        "Agility": 0,
+        "Intelligence": 0,
+        "Willpower": 0,
+        "Charisma": 0,
+        "Light Weapon": 0,
+        "Medium Weapon": 0,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 10,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "action": "Criar Pathfinder/Castaway com Multifaceted e Shadowcast desbloqueado; Khan é hipótese secundária. Snapshot inicial deixa 20 pontos livres para investir em Agility."
+    },
+    {
+      "phase": "pre",
+      "action": "P1–5: mirar 1 STR / 15 FTD / 40 AGL / 30 WIL / 1 CHA / 1 MED / 11 SDW (89 manuais, até 95 disponíveis em P5). Priorizar Swift Rebound → Evasive Expert e Risky Moves → Ghost."
+    },
+    {
+      "phase": "pre",
+      "action": "Subir Fortitude; adquirir Battle Tendency, Braced Collapse, Moving Fortress e Perseverance. Em 75 FTD fazer Fortitude Unbound com Brutus antes de ir a 90."
+    },
+    {
+      "phase": "pre",
+      "attributes": {
+        "Strength": 1,
+        "Fortitude": 90,
+        "Agility": 40,
+        "Intelligence": 0,
+        "Willpower": 30,
+        "Charisma": 1,
+        "Light Weapon": 0,
+        "Medium Weapon": 1,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 11,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "action": "Por volta de P10 completar a tabela pré-Shrine e todas as 14 cartas desta fase, incluindo Reinforced Armor, Ghost e Disbelief. Oferta depende do jogo; não usar Shrine sem as essenciais."
+    },
+    {
+      "phase": "shrine",
+      "attributes": {
+        "Strength": 18,
+        "Fortitude": 65,
+        "Agility": 18,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 18,
+        "Light Weapon": 0,
+        "Medium Weapon": 18,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 18,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "action": "Sem Oath, com 10 Knowledge e nenhum uso anterior, conferir a prévia. Modelo P10: 170 manuais disponíveis, 164 investidos; 1 devolvido = 7 livres. Snapshot estimado por piso de perda."
+    },
+    {
+      "phase": "post",
+      "action": "P13 aproximado: 25 STR / 65 FTD / 25 AGL / 18 WIL / 25 CHA / 18 MED / 40 SDW. Priorizar Charismatic Cast → Tough Love, Exoskeleton e To The Finish."
+    },
+    {
+      "phase": "post",
+      "action": "Subir SDW a 60 para Dark Hours → Dark Rift e Fear the Dark; depois MED a 75. Em torno de P18: 25 STR / 65 FTD / 25 AGL / 18 WIL / 25 CHA / 75 MED / 60 SDW."
+    },
+    {
+      "phase": "post",
+      "action": "Obter Bladeharper depois do Shrine com 75 MED e 25 STR ou AGL, arma diferente de Fists. Vencer as três lutas de Reflection nas Sky Statues; Palm Strike, Decimate e talentos dependem da quest.",
+      "entity": "Oath: Bladeharper"
+    },
+    {
+      "phase": "post",
+      "action": "Fazer Medium Weapon Unbound e Shadowcast Unbound em 75 antes de superar os caps. Unbound não está marcado como concluído."
+    },
+    {
+      "phase": "final",
+      "attributes": {
+        "Strength": 25,
+        "Fortitude": 67,
+        "Agility": 25,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 25,
+        "Light Weapon": 0,
+        "Medium Weapon": 90,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 80,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "action": "Fechar P20 conforme tabela final, adquirir cartas pós-Shrine, upgrades, gemas e equipamento. Peças e rolls são planejados, não possuídos."
+    }
+  ],
+  "score": null,
+  "solver": "Seleção editorial após optimize; atributos da candidata OPTIMAL 1955, lista ampliada de cartas não reotimizada",
+  "warnings": [
+    "a redistribuição excedente quando o piso de perda é atingido é inferida",
+    "A oferta de cartas e a conclusão de quests dependem da progressão em jogo.",
+    "Prever Unbound para Fortitude, Medium Weapon, Shadowcast.",
+    "Multifaceted: Echoes rev.235045 devolve 5 pontos raciais como pontos livres; 320 manuais +10 Shadowcast inicial =330.",
+    "Khan mantém Versatile: 87 MED atende Shattered Katana; depende do talento inato, sem bônus raciais.",
+    "RA final 10%, Ghost aproximadamente 1s; não somar duração de Dark Rift.",
+    "Plano de equipamento, gemas e Mantras do Oath: ver guia anterior, com atributos e Shrine desta variante.",
+    "Salva como Private na conta [conta removida]: [link privado removido]. Exportação conferida em reports/chime-mf-builder-export.json.",
+    "Snapshot pré-Shrine ajustado para 12 Shadowcast para coincidir com a exportação conferida; mesmo pós-Shrine estimado."
+  ],
+  "references": [],
+  "knowledge_version": "s1-2ad133d0b7c3ff862779",
+  "validation_state": null
+}

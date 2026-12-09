@@ -1,0 +1,47 @@
+{
+  "mantras": [
+    "Master's Flourish",
+    "Twincleave",
+    "Reinforce",
+    "Strong Left"
+  ],
+  "origin": "Castaway",
+  "weapon": "Alloyed Katana",
+  "forbidden": [
+    "Observation",
+    "Safety Dance",
+    "Elemental Mentalist",
+    "Narcissist"
+  ],
+  "name": "Bladeharper PvP - Alloyed Katana",
+  "race": "Khan",
+  "attunements": [],
+  "shrine": "require",
+  "traits": {
+    "Proficiency": 6,
+    "Vitality": 6
+  },
+  "pre_talents": [
+    "Reinforced Armor",
+    "Ghost",
+    "Collapsed Lung"
+  ],
+  "post_talents": [
+    "Tough Love"
+  ],
+  "weights": {
+    "hp": 6,
+    "pen": 9,
+    "mobility": 4,
+    "damage": 8,
+    "resistance": 8
+  },
+  "kind": "pvp",
+  "minimum": {
+    "Strength": 25,
+    "Charisma": 25,
+    "Medium Weapon": 75,
+    "Fortitude": 65
+  },
+  "oath": "Bladeharper"
+}

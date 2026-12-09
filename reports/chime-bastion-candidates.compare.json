@@ -1,0 +1,58 @@
+{
+  "left": "Umbra Duelist - Bastion",
+  "right": "Umbra Duelist - Bastion",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {},
+  "selections": {},
+  "talent_phases": {
+    "pre_talents": {
+      "added": [],
+      "removed": [
+        "Martyr"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Martyr"
+      ],
+      "removed": []
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    2109,
+    2109
+  ]
+}

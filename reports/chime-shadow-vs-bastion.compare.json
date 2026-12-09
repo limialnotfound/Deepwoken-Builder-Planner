@@ -1,0 +1,98 @@
+{
+  "left": "Umbra Duelist - Shadow Bladeharper",
+  "right": "Umbra Duelist - Bastion",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {
+    "Fortitude": {
+      "left": 85,
+      "right": 67,
+      "delta": -18
+    },
+    "Willpower": {
+      "left": 0,
+      "right": 18,
+      "delta": 18
+    }
+  },
+  "selections": {
+    "talent": {
+      "added": [
+        "Battle Tendency",
+        "Carnivore",
+        "Grand Feast",
+        "Old Habits Die Hard",
+        "Perseverance",
+        "Reinforced Armor"
+      ],
+      "removed": [
+        "Strong Hold"
+      ]
+    }
+  },
+  "talent_phases": {
+    "pre_talents": {
+      "added": [
+        "Battle Tendency",
+        "Braced Collapse",
+        "Martyr",
+        "Moving Fortress",
+        "Old Habits Die Hard",
+        "Perseverance",
+        "Reinforced Armor",
+        "Scaredy Cat"
+      ],
+      "removed": [
+        "Strong Hold"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Carnivore",
+        "Grand Feast"
+      ],
+      "removed": [
+        "Braced Collapse",
+        "Martyr",
+        "Moving Fortress",
+        "Scaredy Cat"
+      ]
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    2245,
+    2109
+  ]
+}

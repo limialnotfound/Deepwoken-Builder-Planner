@@ -1,0 +1,11 @@
+{
+  "name": "Flamecharm para PvE",
+  "kind": "pve",
+  "race": "Felinor",
+  "weapon": "Battleaxe",
+  "attunements": ["Flamecharm"],
+  "mantras": ["Fire Blade"],
+  "talents": ["Chain of Perfection"],
+  "shrine": "never",
+  "weights": {"damage": 7, "hp": 2}
+}

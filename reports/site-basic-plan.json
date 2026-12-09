@@ -1,0 +1,86 @@
+{
+  "schema": "deepwoken.site-plan/v1",
+  "adapter": "native-v3-discovered-storage-or-dom",
+  "validation": {
+    "state": "UNVERIFIED",
+    "counts": {
+      "PASS": 12,
+      "UNKNOWN": 2,
+      "NOT_APPLICABLE": 1
+    },
+    "knowledge_version": "s1-2ad133d0b7c3ff862779"
+  },
+  "multifaceted_exception": null,
+  "payload": {
+    "version": 3,
+    "stats": {
+      "buildName": "Automation contract example",
+      "buildDescription": "# Automation contract example\n\n## Visão geral\n\n- Tipo · hybrid\n- Modo · Pathfinder\n- Objetivos e pesos · {}\n- Estilo · Exemplo técnico de transferência. Não é recomendação de build para combate.\n- Vantagens · Nenhum\n- Desvantagens · Nenhum\n\n## Configuração principal\n\n- Multifaceted · True\n- Race · Felinor\n- Origin · Castaway\n- Oath · Indefinido\n- Attunement · Nenhum\n- Weapon · Battleaxe\n- Enchantment · Indefinido\n- Resonance · Indefinido\n- Murmur · Indefinido\n\n## Atributos\n\n| Atributo | Bônus racial | Inicial | Pré-shrine | Pós-shrine | Final |\n|---|---:|---:|---:|---:|---:|\n| Strength | 0 | – | – | – | 0 |\n| Fortitude | 0 | – | – | – | 0 |\n| Agility | 0 | – | – | – | 0 |\n| Intelligence | 0 | – | – | – | 0 |\n| Willpower | 0 | – | – | – | 0 |\n| Charisma | 0 | – | – | – | 0 |\n| Light Weapon | 0 | – | – | – | 0 |\n| Medium Weapon | 0 | – | – | – | 0 |\n| Heavy Weapon | 0 | – | – | – | 40 |\n| Flamecharm | 0 | – | – | – | 0 |\n| Frostdraw | 0 | – | – | – | 0 |\n| Thundercall | 0 | – | – | – | 0 |\n| Galebreathe | 0 | – | – | – | 0 |\n| Shadowcast | 0 | – | – | – | 0 |\n| Ironsing | 0 | – | – | – | 0 |\n| Bloodrend | 0 | – | – | – | 0 |\n\n| Etapa | Disponíveis | Investidos | Restantes |\n|---|---:|---:|---:|\n| final | 330 | 40 | 290 |\n\n## Talentos\n\n### Antes do Shrine\n\nNenhum indicado.\n\n### Depois do Shrine\n\nNenhum indicado.\n\n### Sem fase obrigatória\n\nNenhum indicado.\n\n### Recomendados\n\nNenhum indicado.\n\n### Opcionais\n\nNenhum indicado.\n\n### Alternativas\n\nNenhum indicado.\n\n## Progressão\n\nRota indefinida.\n\n## Mantras e equipamentos\n\n- Mantras · Nenhum\n- Equipment · Nenhum\n- Armor · Nenhum\n- Modificadores · {}\n- Traits · {}\n- Boons · Nenhum\n- Flaws · Nenhum\n\n## Análise da build\n\n- Pontuação heurística · Indefinido\n- Solver · Indefinido\n- Subtotal conhecido de HP · 300.0\n- PEN geral em pontos percentuais · 0.0\n- PEN de arma concedida pelo Trait · 0.0\n- Posture base e de Silentheart · 20\n- Dano por golpe de arma com zero estrelas · 23.0\n- Golpe escalado sem anéis, modificadores, resistência do alvo ou penalidades.\n\n## Validação\n\n**Estado UNVERIFIED**\n\nBase s1-2ad133d0b7c3ff862779\n\n- PASS · 12\n- FAIL · 0\n- UNKNOWN · 2\n- WARNING · 0\n- NOT_APPLICABLE · 1\n\n- **PASS** · Disponibilidade na revisão e no modo · race:felinor\n  - [Fonte, rev. 234910](https://deepwoken.fandom.com/wiki/Felinor?oldid=234910)\n- **PASS** · Referência da entidade · race:felinor\n  - [Fonte, rev. 234910](https://deepwoken.fandom.com/wiki/Felinor?oldid=234910)\n- **PASS** · Disponibilidade na revisão e no modo · origin:castaway\n  - [Fonte, rev. 231283](https://deepwoken.fandom.com/wiki/Castaway?oldid=231283)\n- **PASS** · Referência da entidade · origin:castaway\n  - [Fonte, rev. 231283](https://deepwoken.fandom.com/wiki/Castaway?oldid=231283)\n- **PASS** · Disponibilidade na revisão e no modo · weapon:battleaxe\n  - [Fonte, rev. 234816](https://deepwoken.fandom.com/wiki/Battleaxe?oldid=234816)\n- **PASS** · Referência da entidade · weapon:battleaxe\n  - [Fonte, rev. 234816](https://deepwoken.fandom.com/wiki/Battleaxe?oldid=234816)\n- **PASS** · Atributos entre 0 e 100\n  - [Fonte, rev. 233455](https://deepwoken.fandom.com/wiki/Attributes?oldid=233455)\n- **PASS** · Pontos em Attunements selecionados\n  - [Fonte, rev. 233455](https://deepwoken.fandom.com/wiki/Attributes?oldid=233455)\n- **PASS** · Piso de pontos concedidos\n  - [Fonte, rev. 233455](https://deepwoken.fandom.com/wiki/Attributes?oldid=233455)\n- **UNKNOWN** · Distribuição inicial ausente\n  - [Fonte, rev. 233455](https://deepwoken.fandom.com/wiki/Attributes?oldid=233455)\n- **PASS** · Orçamento final de pontos manuais\n  - [Fonte, rev. 212627](https://deepwoken.fandom.com/wiki/Power?oldid=212627)\n- **NOT_APPLICABLE** · Build sem Shrine of Order\n  - [Fonte, rev. 235643](https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Order?oldid=235643)\n- **PASS** · Requisitos da configuração final · origin:castaway\n  - [Fonte, rev. 231283](https://deepwoken.fandom.com/wiki/Castaway?oldid=231283)\n- **PASS** · Requisitos da configuração final · weapon:battleaxe\n  - [Fonte, rev. 234816](https://deepwoken.fandom.com/wiki/Battleaxe?oldid=234816)\n- **UNKNOWN** · Seleção e saldo de Boons e Flaws de criação\n  - Escolha Boons compatíveis com o saldo concedido pelos Flaws.\n  - [Fonte, rev. 235331](https://deepwoken.fandom.com/wiki/Boons_and_Flaws?oldid=235331)\n\n## Referências\n\n- [Felinor, rev. 234910](https://deepwoken.fandom.com/wiki/Felinor?oldid=234910) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Castaway, rev. 231283](https://deepwoken.fandom.com/wiki/Castaway?oldid=231283) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Battleaxe, rev. 234816](https://deepwoken.fandom.com/wiki/Battleaxe?oldid=234816) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Attributes, rev. 233455](https://deepwoken.fandom.com/wiki/Attributes?oldid=233455) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Power, rev. 212627](https://deepwoken.fandom.com/wiki/Power?oldid=212627) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Deep Shrines/Shrine of Order, rev. 235643](https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Order?oldid=235643) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n- [Boons and Flaws, rev. 235331](https://deepwoken.fandom.com/wiki/Boons_and_Flaws?oldid=235331) · CC BY-SA 3.0 (content derived from the Deepwoken Wiki)\n",
+      "meta": {
+        "Race": "Felinor",
+        "Oath": "None",
+        "Origin": "Castaway",
+        "Murmur": "None",
+        "Bell": "None",
+        "Outfit": "None"
+      },
+      "traits": {
+        "Vitality": 0,
+        "Erudition": 0,
+        "Proficiency": 0,
+        "Songchant": 0
+      },
+      "boon1": "None",
+      "boon2": "None",
+      "flaw1": "None",
+      "flaw2": "None",
+      "flaw3": "None"
+    },
+    "attributes": {
+      "base": {
+        "Strength": 0,
+        "Fortitude": 0,
+        "Agility": 0,
+        "Intelligence": 0,
+        "Willpower": 0,
+        "Charisma": 0
+      },
+      "weapon": {
+        "Light Wep.": 0,
+        "Medium Wep.": 0,
+        "Heavy Wep.": 40
+      },
+      "attunement": {
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 0,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      }
+    },
+    "multifaceted": true,
+    "talents": [],
+    "mantras": [],
+    "weapons": "Battleaxe",
+    "enchant": "",
+    "preShrine": {},
+    "postShrine": {},
+    "weaponStars": {
+      "count": 0,
+      "mod": "DMG%"
+    },
+    "content": {
+      "mantraModifications": {},
+      "notes": "Exemplo técnico"
+    },
+    "equipment": {}
+  },
+  "unsupported": [],
+  "caveats": [
+    "Detalhes nativos de equipamento/Mantras exigem revisão; não ampliam a validação mecânica."
+  ],
+  "visibility": "private",
+  "fingerprint": "98f3539bc662714f8bbc0a53952aa8c927ddd5e6a5a18a3e79d8c5f55d888583"
+}

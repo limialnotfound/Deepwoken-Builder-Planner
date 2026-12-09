@@ -1,0 +1,89 @@
+{
+  "kind": "pve",
+  "race": "Vesperian",
+  "origin": "Castaway",
+  "oath": "Oathless",
+  "weapon": "Messer",
+  "attunements": [
+    "Frostdraw",
+    "Flamecharm"
+  ],
+  "talents": [
+    "Chain of Perfection",
+    "Grand Feast",
+    "Underdog",
+    "Exoskeleton",
+    "To The Finish",
+    "Perfect Flash",
+    "Azure Flames",
+    "Glass Path: Crystallization",
+    "Risky Moves",
+    "Evasive Expert",
+    "Steel Scales",
+    "Eureka",
+    "talent:undying-flame"
+  ],
+  "mantras": [
+    "Warden's Blades",
+    "Ice Carve",
+    "Relentless Flames",
+    "Flame Wisp",
+    "Graceful Flame",
+    "Flame of Denial",
+    "Burning Servants",
+    "Ice Skate"
+  ],
+  "traits": {
+    "Songchant": 6,
+    "Vitality": 6
+  },
+  "required": {
+    "armor": [
+      "Black Diver"
+    ],
+    "enchantment": [
+      "Astral"
+    ],
+    "equipment": [
+      "Celestial Boots",
+      "Diver's Ring"
+    ],
+    "resonance": [
+      "Sacred Field"
+    ]
+  },
+  "weights": {
+    "damage": 7,
+    "hp": 3,
+    "pen": 0,
+    "resistance": 3,
+    "mobility": 1,
+    "efficiency": 2
+  },
+  "preferred_talents": [
+    "Eureka",
+    "talent:speed-demon",
+    "Spine Cutter",
+    "talent:undying-flame"
+  ],
+  "shrine": "never",
+  "name": "Messer Frostfire PvE",
+  "minimum": {
+    "Strength": 5,
+    "Fortitude": 50,
+    "Agility": 25,
+    "Intelligence": 30,
+    "Willpower": 50,
+    "Medium Weapon": 10,
+    "Frostdraw": 80,
+    "Flamecharm": 80
+  },
+  "forbidden": [
+    "Flashboil",
+    "Unyielding Frost",
+    "Flame Within",
+    "Eruption Path: Lava Serpent",
+    "Observation",
+    "Safety Dance"
+  ]
+}

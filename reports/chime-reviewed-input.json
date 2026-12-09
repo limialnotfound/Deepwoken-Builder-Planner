@@ -1,0 +1,1095 @@
+{
+  "name": "Umbra Duelist - Chime 1v1 - Revisada 2026-11-26",
+  "kind": "pvp",
+  "description": "Híbrida Shadowcast/Medium Weapon para Chime 1v1; planejamento teórico com validação parcial e Shrine estimado.",
+  "playstyle": "Confirmar Charm e controlar Ether com Shadowcast; alternar M1, critical e Palm Strike/Decimate. Usar Dark Rift defensivamente e Reveal somente em janelas justificadas.",
+  "advantages": [
+    "30% PEN inata e critical multihit da Shattered Katana",
+    "Charm, controle de Ether e respostas defensivas de Shadowcast",
+    "Equipamento justificado por efeitos e orçamento de pips"
+  ],
+  "disadvantages": [
+    "Sem Intelligence, depende de gestão de Ether e equipamento",
+    "Reinforced Armor reduzida a 11,6% e Ghost reduzido a cerca de 1s",
+    "Shrine estimado; cartas, desbloqueio de Shadowcast e quests pendentes"
+  ],
+  "objectives": {
+    "damage": 8,
+    "hp": 7,
+    "pen": 7,
+    "resistance": 8,
+    "mobility": 5,
+    "efficiency": 5
+  },
+  "request": {
+    "name": "Umbra Duelist - Bastion",
+    "kind": "pvp",
+    "race": "Khan",
+    "origin": "Castaway",
+    "oath": "Bladeharper",
+    "weapon": "Shattered Katana",
+    "attunements": [
+      "Shadowcast"
+    ],
+    "talents": [
+      "Exoskeleton",
+      "To The Finish",
+      "Spine Cutter",
+      "Tough Love",
+      "Dark God",
+      "Dark Rift",
+      "Singularity",
+      "Fear the Dark",
+      "Dark Synergy",
+      "talent:speed-demon"
+    ],
+    "pre_talents": [
+      "Reinforced Armor",
+      "Ghost"
+    ],
+    "post_talents": [],
+    "mantras": [
+      "Shadow Gun",
+      "Shadow Eruption",
+      "Rising Shadow",
+      "Shadow Assault",
+      "Reinforce"
+    ],
+    "preferred_talents": [
+      "Reinforced Armor",
+      "Ghost",
+      "Conditioned Runner"
+    ],
+    "required": {},
+    "forbidden": [
+      "Observation",
+      "Safety Dance",
+      "Elemental Mentalist",
+      "Narcissist",
+      "Sightless Still",
+      "Berserk"
+    ],
+    "shrine": "require",
+    "mode": "Pathfinder",
+    "weights": {
+      "hp": 7,
+      "resistance": 8,
+      "damage": 8,
+      "pen": 7,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    "minimum": {
+      "Strength": 25,
+      "Fortitude": 65,
+      "Agility": 25,
+      "Charisma": 25,
+      "Medium Weapon": 90,
+      "Shadowcast": 80
+    },
+    "maximum": {
+      "Light Weapon": 0,
+      "Heavy Weapon": 0
+    },
+    "facts": {},
+    "traits": {
+      "Vitality": 6,
+      "Proficiency": 3,
+      "Erudition": 3
+    },
+    "mantra_modifiers": {}
+  },
+  "mode": "Pathfinder",
+  "power": 20,
+  "race": "Khan",
+  "origin": "Castaway",
+  "oath": "Oath: Bladeharper",
+  "attunements": [
+    "Shadowcast"
+  ],
+  "weapon": "Shattered Katana",
+  "enchantment": "Detonation",
+  "resonance": null,
+  "murmur": "Ardour",
+  "initial": {
+    "Strength": 3,
+    "Fortitude": 0,
+    "Agility": 17,
+    "Intelligence": 0,
+    "Willpower": 0,
+    "Charisma": 0,
+    "Light Weapon": 0,
+    "Medium Weapon": 0,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 10,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "final": {
+    "Strength": 25,
+    "Fortitude": 67,
+    "Agility": 25,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 25,
+    "Light Weapon": 0,
+    "Medium Weapon": 90,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 80,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "shrine": {
+    "pre": {
+      "Strength": 4,
+      "Fortitude": 90,
+      "Agility": 40,
+      "Intelligence": 0,
+      "Willpower": 30,
+      "Charisma": 1,
+      "Light Weapon": 0,
+      "Medium Weapon": 1,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 11,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "post": {
+      "Strength": 18,
+      "Fortitude": 65,
+      "Agility": 18,
+      "Intelligence": 0,
+      "Willpower": 18,
+      "Charisma": 18,
+      "Light Weapon": 0,
+      "Medium Weapon": 18,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 18,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "power": 10,
+    "knowledge": 10,
+    "oath": null,
+    "prior_uses": 0,
+    "mode": "Pathfinder"
+  },
+  "talents": [],
+  "pre_talents": [
+    "Battle Tendency",
+    "Braced Collapse",
+    "Martyr",
+    "Moving Fortress",
+    "Old Habits Die Hard",
+    "Perseverance",
+    "Risky Moves",
+    "Scaredy Cat",
+    "Swift Rebound",
+    "Evasive Expert",
+    "Reinforced Armor",
+    "Ghost",
+    "Disbelief",
+    "Grasp on Reality"
+  ],
+  "post_talents": [
+    "Carnivore",
+    "Charismatic Cast",
+    "Dark God",
+    "Dark Hours",
+    "Endurance Runner",
+    "Exoskeleton",
+    "Fear the Dark",
+    "Precise Swing",
+    "Singularity",
+    "_Speed Demon_",
+    "Spine Cutter",
+    "To The Finish",
+    "Ready or Not",
+    "Dark Rift",
+    "Dark Synergy",
+    "Grand Feast",
+    "Tough Love",
+    "Thresher Claws",
+    "Wyvern's Claw",
+    "Defensive Reprisal",
+    "Down to your Level",
+    "Blade Dancer",
+    "Fast Blade",
+    "Speed Emission",
+    "Matador",
+    "Armor Conserver",
+    "Padded Armor",
+    "Concussion",
+    "Lasting Sorrow",
+    "Shadow Overflow",
+    "talent:bulldozer",
+    "talent:going-nowhere",
+    "Steady Footing",
+    "Champion's Regalia",
+    "Strong Stern",
+    "Termite"
+  ],
+  "recommended": [],
+  "optional": [
+    "Palm Strike e Decimate, obtidos pela progressão de Bladeharper; ver complemento para slots."
+  ],
+  "alternatives": [
+    "Shadow Bladeharper sem Shrine: candidata umbra-duelist-shadow-bladeharper-2.json, com custos de equipamento e talentos a rever.",
+    "Attunement-less Bladeharper: mais atributos físicos, perde o controle de Ether e a sinergia de Dark Pearls.",
+    "Crypt Jetstriker: mobilidade e Wreathing Shade, sem enchant; exige outra progressão e distribuição."
+  ],
+  "mantras": [
+    "Shadow Gun",
+    "Shadow Eruption",
+    "Rising Shadow",
+    "Shadow Assault",
+    "Reinforce"
+  ],
+  "mantra_modifiers": {
+    "Shadow Gun": [
+      "Blue Gem"
+    ],
+    "Shadow Eruption": [
+      "Blue Gem"
+    ],
+    "Rising Shadow": [
+      "Bloodless Gem"
+    ],
+    "Shadow Assault": [
+      "Blue Gem"
+    ],
+    "Reinforce": [
+      "Blue Gem"
+    ]
+  },
+  "equipment": [
+    "Aegis of Enmity",
+    "Bastions of Enmity",
+    "Wartreads of Enmity",
+    "Hivelord Mask",
+    "Warmaster's Medallion",
+    "Dark Pearls",
+    "Moon Ring",
+    "Waning Ring",
+    "Dawnfist's Ring",
+    "Maestro's Ring"
+  ],
+  "armor": "Black Diver",
+  "traits": {
+    "Vitality": 6,
+    "Proficiency": 3,
+    "Erudition": 3
+  },
+  "boons": [
+    "Scrapper",
+    "Steadfast"
+  ],
+  "flaws": [
+    "Squeamish",
+    "Obvious"
+  ],
+  "fighting_style": null,
+  "facts": {},
+  "unbound": [],
+  "progression": [
+    {
+      "phase": "initial",
+      "action": "Criação: Khan como hipótese, Pathfinder/Castaway, Shadowcast previamente desbloqueado. Os 15 pontos livres vão a Agility (17 efetivos).",
+      "attributes": {
+        "Strength": 3,
+        "Fortitude": 0,
+        "Agility": 17,
+        "Intelligence": 0,
+        "Willpower": 0,
+        "Charisma": 0,
+        "Light Weapon": 0,
+        "Medium Weapon": 0,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 10,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "pre",
+      "action": "Até Power 5, mirar 40 Agility, 30 Willpower e 15 Fortitude. Colocar 1 ponto manual em Strength, Charisma, Medium Weapon e Shadowcast para elegibilidade no Shrine.",
+      "attributes": {
+        "Strength": 4,
+        "Fortitude": 15,
+        "Agility": 40,
+        "Intelligence": 0,
+        "Willpower": 30,
+        "Charisma": 1,
+        "Light Weapon": 0,
+        "Medium Weapon": 1,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 11,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "pre",
+      "action": "Priorizar Swift Rebound → Evasive Expert, Risky Moves → Ghost. Obter os quatro pré-requisitos de Reinforced Armor conforme Fortitude sobe. Disbelief deve ser adquirido antes do Shrine.",
+      "attributes": null,
+      "entity": null
+    },
+    {
+      "phase": "pre",
+      "action": "Em 75 Fortitude, obter Fortitude Unbound com Brutus em Fort Merit; só então seguir a 90. Quest planejada, não confirmada.",
+      "attributes": null,
+      "entity": null
+    },
+    {
+      "phase": "pre",
+      "action": "Power 10 estimado: completar a tabela pré-Shrine e as 14 cartas planejadas. Usar Talent Deck/Favour/Foretell e rerrolagens quando disponíveis. Não usar o Shrine sem Reinforced Armor e Ghost.",
+      "attributes": {
+        "Strength": 4,
+        "Fortitude": 90,
+        "Agility": 40,
+        "Intelligence": 0,
+        "Willpower": 30,
+        "Charisma": 1,
+        "Light Weapon": 0,
+        "Medium Weapon": 1,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 11,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Battle Tendency"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Braced Collapse"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Martyr"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Moving Fortress"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Old Habits Die Hard"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Perseverance"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Risky Moves"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Scaredy Cat"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Swift Rebound"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Evasive Expert"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Reinforced Armor"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Ghost"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Disbelief"
+    },
+    {
+      "phase": "pre",
+      "action": "Carta planejada antes do Shrine; oferta e aquisição dependem do jogo",
+      "attributes": null,
+      "entity": "Grasp on Reality"
+    },
+    {
+      "phase": "shrine",
+      "action": "Sem Oath, com 10 Knowledge e nenhum uso anterior, conferir a prévia e usar Shrine of Order em Power 10. Snapshot estimado; 3 pontos não gastos + 4 devolvidos = 7 livres no modelo principal.",
+      "attributes": {
+        "Strength": 18,
+        "Fortitude": 65,
+        "Agility": 18,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 18,
+        "Light Weapon": 0,
+        "Medium Weapon": 18,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 18,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "post",
+      "action": "Até aproximadamente Power 13, completar 25 Strength/Agility/Charisma e 40 Shadowcast. Priorizar Charismatic Cast → Tough Love, Exoskeleton, To The Finish e Singularity.",
+      "attributes": {
+        "Strength": 25,
+        "Fortitude": 65,
+        "Agility": 25,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 25,
+        "Light Weapon": 0,
+        "Medium Weapon": 18,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 40,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "post",
+      "action": "Subir Shadowcast a 60 para Dark Hours → Dark Rift e Fear the Dark; então Medium Weapon a 75. Estágio possível por volta de Power 18.",
+      "attributes": {
+        "Strength": 25,
+        "Fortitude": 65,
+        "Agility": 25,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 25,
+        "Light Weapon": 0,
+        "Medium Weapon": 75,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 60,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "post",
+      "action": "Com 75 Medium Weapon e 25 Strength/Agility, usar uma arma que não seja Fists e vencer Mind's Reflection em uma Sky Statue. Completar outras duas vitórias para os talentos e Palm Strike/Decimate. Quest planejada, não confirmada.",
+      "attributes": null,
+      "entity": "Bladeharper"
+    },
+    {
+      "phase": "post",
+      "action": "Fazer Medium Weapon Unbound em 75 pelo Vigil's Savior/Evengarde Rest ou boss; com 75 Shadowcast, derrotar um boss humanoide para Shadowcast Unbound. Só ultrapassar os caps após concluir os desbloqueios.",
+      "attributes": null,
+      "entity": null
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Carnivore"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Charismatic Cast"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Dark God"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Dark Hours"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Endurance Runner"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Exoskeleton"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Fear the Dark"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Precise Swing"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Singularity"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "_Speed Demon_"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Spine Cutter"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "To The Finish"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Ready or Not"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Dark Rift"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Dark Synergy"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Grand Feast"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Tough Love"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Thresher Claws"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Wyvern's Claw"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Defensive Reprisal"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Down to your Level"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Blade Dancer"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Fast Blade"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Speed Emission"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Matador"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Armor Conserver"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Padded Armor"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Concussion"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Lasting Sorrow"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Shadow Overflow"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "talent:bulldozer"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "talent:going-nowhere"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Steady Footing"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Champion's Regalia"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Strong Stern"
+    },
+    {
+      "phase": "post",
+      "action": "Carta planejada quando cumprir requisitos e pré-requisitos; seguir a prioridade de duelo do complemento",
+      "attributes": null,
+      "entity": "Termite"
+    },
+    {
+      "phase": "final",
+      "action": "Power 20: completar 90 Medium Weapon, 80 Shadowcast e 67 Fortitude. Se a prévia do Shrine divergir, revalidar antes de investir pontos irrecuperáveis.",
+      "attributes": {
+        "Strength": 25,
+        "Fortitude": 67,
+        "Agility": 25,
+        "Intelligence": 0,
+        "Willpower": 18,
+        "Charisma": 25,
+        "Light Weapon": 0,
+        "Medium Weapon": 90,
+        "Heavy Weapon": 0,
+        "Flamecharm": 0,
+        "Frostdraw": 0,
+        "Thundercall": 0,
+        "Galebreathe": 0,
+        "Shadowcast": 80,
+        "Ironsing": 0,
+        "Bloodrend": 0
+      },
+      "entity": null
+    },
+    {
+      "phase": "final",
+      "action": "Upgrade dos quatro Shadowcast Mantras a nível 5 com 80 Shadowcast; Reinforce a nível 4 com 67 Fortitude. Equipar o kit e conferir slots, gemas e estrelas. Nenhum teste de combate realizado.",
+      "attributes": null,
+      "entity": null
+    }
+  ],
+  "score": null,
+  "solver": "Revisão manual da candidata CP-SAT OPTIMAL (2109 antes da revisão)",
+  "warnings": [
+    "UNVERIFIED: planejamento, não personagem existente nem build testada em combate.",
+    "Shrine: modelo efetivo estima 18/65/18/0/18/18/18 MED/18 SDW; a alternativa racial difere. Conferir a prévia em jogo.",
+    "A redução de PEN recebida de Reinforced Armor é 11,6% com 67 Fortitude, não 30%; Ghost dura aproximadamente 1,0005s com 25 Agility.",
+    "Ghost, Risky Moves e Dark Rift podem ativar juntos: não somar durações ou tratá-los como três esquivas independentes.",
+    "Fortitude Unbound antes do Shrine; Medium Weapon e Shadowcast Unbound após, conforme rota. Nenhuma quest foi marcada como concluída.",
+    "Palm Strike e Decimate são planejados como dois Combat Mantras do Oath; não constam do campo mantras porque o índice não contém essas entidades. Auditar no complemento.",
+    "Perfect Lens x1 em Shadow Assault e Cloudstone x1 em Shadow Eruption são ajustes opcionais conferidos no Markdown, sem representação estruturada; manter variante base sem eles se Ether for insuficiente.",
+    "Pips, estrelas, slots e níveis de Mantras foram auditados manualmente. O validador não simula dano real nem todas essas combinações.",
+    "Save privado bloqueado: conta [conta removida] confirmada, menu oferece Save & get share link, sem opção explícita de privacidade no salvamento ou Settings. Nada salvo/publicado no site.",
+    "Conditioned Runner foi excluído: Talents rev. 235773 o marca como bugado. Não contar sua redução de dano. Ready or Not é apenas proteção condicional de abertura.",
+    "Enchants de equipamento planejados: Drowned em Head, Entanglement em Arms e Multiplicity em Legs. Não repetir o mesmo enchant. A CLI só representa o enchant da arma; ver auditoria manual no complemento.",
+    "Moon Ring e Waning Ring priorizam pips de HP/Ether. Dawnfist's Ring e Maestro's Ring sofrem redução de eficácia por usar dois Scaling Rings; não somar duas contribuições integrais de 1,2 scaling."
+  ],
+  "references": [
+    {
+      "title": "Khan",
+      "url": "https://deepwoken.fandom.com/wiki/Khan",
+      "path": "index/Khan.md",
+      "revision": 228585,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Castaway",
+      "url": "https://deepwoken.fandom.com/wiki/Castaway",
+      "path": "index/Castaway.md",
+      "revision": 231283,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Oath: Bladeharper",
+      "url": "https://deepwoken.fandom.com/wiki/Oath%3A_Bladeharper",
+      "path": "index/Oath%3A_Bladeharper.md",
+      "revision": 234121,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Shattered Katana",
+      "url": "https://deepwoken.fandom.com/wiki/Shattered_Katana",
+      "path": "index/Shattered_Katana.md",
+      "revision": 234340,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Shadowcast",
+      "url": "https://deepwoken.fandom.com/wiki/Shadowcast",
+      "path": "index/Shadowcast.md",
+      "revision": 233176,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bastion"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Marauder"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Butterfly"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Alley Cat"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Apex Predator"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Charm Caster"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Darksiphon"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Freak of Nature"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadowcaster"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vigil Swordsman"
+    },
+    {
+      "title": "Shadowcast",
+      "url": "https://deepwoken.fandom.com/wiki/Shadowcast",
+      "path": "index/Shadowcast.md",
+      "revision": 233176,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadow Gun (☆☆☆)"
+    },
+    {
+      "title": "Shadowcast",
+      "url": "https://deepwoken.fandom.com/wiki/Shadowcast",
+      "path": "index/Shadowcast.md",
+      "revision": 233176,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadow Eruption (★☆☆)"
+    },
+    {
+      "title": "Shadowcast",
+      "url": "https://deepwoken.fandom.com/wiki/Shadowcast",
+      "path": "index/Shadowcast.md",
+      "revision": 233176,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Rising Shadow (★★☆)"
+    },
+    {
+      "title": "Shadowcast",
+      "url": "https://deepwoken.fandom.com/wiki/Shadowcast",
+      "path": "index/Shadowcast.md",
+      "revision": 233176,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadow Assault (★★☆)"
+    },
+    {
+      "title": "Attunement-less",
+      "url": "https://deepwoken.fandom.com/wiki/Attunement-less",
+      "path": "index/Attunement-less.md",
+      "revision": 235530,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Reinforce (☆☆☆)"
+    },
+    {
+      "title": "Traits",
+      "url": "https://deepwoken.fandom.com/wiki/Traits",
+      "path": "index/Traits.md",
+      "revision": 227857,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vitality"
+    },
+    {
+      "title": "Traits",
+      "url": "https://deepwoken.fandom.com/wiki/Traits",
+      "path": "index/Traits.md",
+      "revision": 227857,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Proficiency"
+    },
+    {
+      "title": "Traits",
+      "url": "https://deepwoken.fandom.com/wiki/Traits",
+      "path": "index/Traits.md",
+      "revision": 227857,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Erudition"
+    },
+    {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Boons"
+    },
+    {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Flaws"
+    },
+    {
+      "title": "Attributes",
+      "url": "https://deepwoken.fandom.com/wiki/Attributes",
+      "path": "index/Attributes.md",
+      "revision": 233455,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Attributes Unbound",
+      "url": "https://deepwoken.fandom.com/wiki/Attributes_Unbound",
+      "path": "index/Attributes_Unbound.md",
+      "revision": 230824,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Power",
+      "url": "https://deepwoken.fandom.com/wiki/Power",
+      "path": "index/Power.md",
+      "revision": 212627,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Deep Shrines/Shrine of Order",
+      "url": "https://deepwoken.fandom.com/wiki/Deep_Shrines/Shrine_of_Order",
+      "path": "index/Deep_Shrines/Shrine_of_Order.md",
+      "revision": 235643,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Traits",
+      "url": "https://deepwoken.fandom.com/wiki/Traits",
+      "path": "index/Traits.md",
+      "revision": 227857,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    },
+    {
+      "title": "Boons and Flaws",
+      "url": "https://deepwoken.fandom.com/wiki/Boons_and_Flaws",
+      "path": "index/Boons_and_Flaws.md",
+      "revision": 235331,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": null
+    }
+  ],
+  "knowledge_version": "s1-2ad133d0b7c3ff862779",
+  "validation_state": "UNVERIFIED"
+}

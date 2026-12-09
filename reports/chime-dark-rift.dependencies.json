@@ -1,0 +1,64 @@
+{
+  "root": "talent:dark-rift",
+  "nodes": {
+    "talent:dark-rift": {
+      "name": "Dark Rift",
+      "requirements": {
+        "state": "verified",
+        "raw": "[Dark Hours](#dark-hours), 60 Shadowcast",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "entity",
+              "key": "talent:dark-hours",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Shadowcast",
+              "value": 60,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Darksiphon"
+      },
+      "incompatible": []
+    },
+    "talent:dark-hours": {
+      "name": "Dark Hours",
+      "requirements": {
+        "state": "verified",
+        "raw": "35 Shadowcast",
+        "expr": {
+          "op": "min",
+          "key": "Shadowcast",
+          "value": 35,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Darksiphon"
+      },
+      "incompatible": []
+    }
+  },
+  "cycles": [],
+  "unresolved": []
+}

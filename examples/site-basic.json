@@ -1,0 +1,17 @@
+{
+  "build": {
+    "name": "Automation contract example",
+    "multifaceted": true,
+    "race": "Felinor",
+    "origin": "Castaway",
+    "power": 20,
+    "final": {"Heavy Weapon": 40},
+    "weapon": "Battleaxe",
+    "description": "Exemplo técnico de transferência. Não é recomendação de build para combate."
+  },
+  "site": {
+    "weaponStars": {"count": 0, "mod": "DMG%"},
+    "content": {"mantraModifications": {}, "notes": "Exemplo técnico"},
+    "equipment": {}
+  }
+}

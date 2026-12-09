@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepwoken-planner"
+version = "0.1.0"
+description = "Planejador local de builds Deepwoken"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.8,<3", "ortools>=9.12,<10"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+mcp = ["mcp>=1.20,<2"]
+
+[project.scripts]
+deepwoken = "deepwoken.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+deepwoken = ["site_worker.cjs"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

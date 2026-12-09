@@ -1,0 +1,5 @@
+{
+  "command": "deepwoken validate reports/chime-reviewed-input.json --json",
+  "exit_code": 4,
+  "date": "2026-11-26"
+}

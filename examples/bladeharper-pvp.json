@@ -1,0 +1,52 @@
+{
+  "mantras": [
+    "Master's Flourish",
+    "Twincleave",
+    "Reinforce",
+    "Strong Left",
+    "Skyshatter Kick"
+  ],
+  "origin": "Castaway",
+  "weapon": "Shattered Katana",
+  "forbidden": [
+    "Observation",
+    "Safety Dance",
+    "Elemental Mentalist",
+    "Narcissist"
+  ],
+  "name": "Bladeharper PvP - Shattered Katana",
+  "race": "Khan",
+  "attunements": [],
+  "shrine": "require",
+  "traits": {
+    "Proficiency": 6,
+    "Vitality": 6
+  },
+  "pre_talents": [
+    "Reinforced Armor",
+    "Ghost",
+    "Unfazed"
+  ],
+  "post_talents": [
+    "Tough Love",
+    "Spine Cutter",
+    "Exoskeleton",
+    "To The Finish"
+  ],
+  "weights": {
+    "hp": 6,
+    "pen": 9,
+    "mobility": 4,
+    "damage": 8,
+    "resistance": 8
+  },
+  "kind": "pvp",
+  "minimum": {
+    "Strength": 25,
+    "Charisma": 25,
+    "Medium Weapon": 87,
+    "Fortitude": 65,
+    "Agility": 25
+  },
+  "oath": "Bladeharper"
+}

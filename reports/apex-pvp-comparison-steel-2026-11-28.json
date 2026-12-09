@@ -1,0 +1,143 @@
+{
+  "left": "Apex PvP Shattered 2026-11-28",
+  "right": "Apex PvP Steel 2026-11-28",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {
+    "Strength": {
+      "left": 25,
+      "right": 50,
+      "delta": 25
+    },
+    "Fortitude": {
+      "left": 67,
+      "right": 100,
+      "delta": 33
+    },
+    "Agility": {
+      "left": 25,
+      "right": 30,
+      "delta": 5
+    },
+    "Willpower": {
+      "left": 18,
+      "right": 25,
+      "delta": 7
+    },
+    "Medium Weapon": {
+      "left": 90,
+      "right": 100,
+      "delta": 10
+    },
+    "Shadowcast": {
+      "left": 80,
+      "right": 0,
+      "delta": -80
+    }
+  },
+  "selections": {
+    "attunement": {
+      "added": [],
+      "removed": [
+        "Shadowcast"
+      ]
+    },
+    "talent": {
+      "added": [
+        "Grasp on Reality",
+        "Lights Out",
+        "Strong Hold",
+        "Unfazed"
+      ],
+      "removed": [
+        "Dark God",
+        "Dark Hours",
+        "Dark Rift",
+        "Dark Synergy",
+        "Fear the Dark",
+        "Singularity",
+        "_Speed Demon_"
+      ]
+    },
+    "mantra": {
+      "added": [
+        "Master's Flourish",
+        "Strong Left",
+        "Twincleave"
+      ],
+      "removed": [
+        "Rising Shadow",
+        "Shadow Assault",
+        "Shadow Eruption",
+        "Shadow Gun"
+      ]
+    }
+  },
+  "talent_phases": {
+    "pre_talents": {
+      "added": [
+        "Grasp on Reality",
+        "Lights Out",
+        "Unfazed"
+      ],
+      "removed": [
+        "Braced Collapse",
+        "Moving Fortress",
+        "Reinforced Armor"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Braced Collapse",
+        "Moving Fortress",
+        "Reinforced Armor",
+        "Strong Hold"
+      ],
+      "removed": [
+        "Dark God",
+        "Dark Hours",
+        "Dark Rift",
+        "Dark Synergy",
+        "Fear the Dark",
+        "Singularity",
+        "_Speed Demon_"
+      ]
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    1955,
+    2164
+  ]
+}

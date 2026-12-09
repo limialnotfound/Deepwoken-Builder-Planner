@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "code": "SITE_TIMEOUT",
+  "phase": "apply",
+  "retryable": true,
+  "elapsed_ms": 8461,
+  "ai_calls": 0,
+  "process_ms": 8764
+}

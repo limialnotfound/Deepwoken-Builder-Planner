@@ -1,0 +1,11 @@
+{
+  "name": "Silentheart Resiliente",
+  "kind": "pvp",
+  "race": "Felinor",
+  "oath": "Silentheart",
+  "weapon": "Shattered Katana",
+  "attunements": [],
+  "talents": ["Exoskeleton"],
+  "shrine": "allow",
+  "weights": {"damage": 5, "pen": 5, "resistance": 5, "hp": 4}
+}

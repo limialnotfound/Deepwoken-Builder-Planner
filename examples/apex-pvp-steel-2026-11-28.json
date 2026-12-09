@@ -1,0 +1,62 @@
+{
+  "name": "Apex PvP Steel 2026-11-28",
+  "kind": "pvp",
+  "race": "Khan",
+  "origin": "Castaway",
+  "oath": "Bladeharper",
+  "weapon": "Shattered Katana",
+  "attunements": [],
+  "shrine": "allow",
+  "talents": [
+    "Exoskeleton",
+    "To The Finish",
+    "Spine Cutter",
+    "Tough Love",
+    "Reinforced Armor",
+    "Ghost"
+  ],
+  "preferred_talents": [
+    "Collapsed Lung",
+    "Unfazed"
+  ],
+  "forbidden": [
+    "Observation",
+    "Safety Dance",
+    "Elemental Mentalist",
+    "Narcissist",
+    "Berserk",
+    "Conditioned Runner"
+  ],
+  "mantras": [
+    "Master's Flourish",
+    "Twincleave",
+    "Strong Left",
+    "Reinforce"
+  ],
+  "minimum": {
+    "Strength": 25,
+    "Fortitude": 65,
+    "Agility": 25,
+    "Charisma": 25,
+    "Medium Weapon": 90
+  },
+  "maximum": {
+    "Light Weapon": 0,
+    "Heavy Weapon": 0
+  },
+  "traits": {
+    "Vitality": 6,
+    "Proficiency": 3,
+    "Erudition": 3
+  },
+  "weights": {
+    "hp": 7,
+    "resistance": 8,
+    "damage": 8,
+    "pen": 7,
+    "mobility": 5,
+    "efficiency": 5
+  },
+  "facts": {},
+  "multifaceted": true
+}

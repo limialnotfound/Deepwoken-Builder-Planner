@@ -1,0 +1,190 @@
+{
+  "left": "Umbra Multifaceted - Chime revisada",
+  "right": "Umbra Multifaceted Alloyed",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {
+    "Fortitude": {
+      "left": 65,
+      "right": 77,
+      "delta": 12
+    },
+    "Medium Weapon": {
+      "left": 87,
+      "right": 75,
+      "delta": -12
+    }
+  },
+  "selections": {
+    "weapon": {
+      "added": [
+        "Alloyed Katana"
+      ],
+      "removed": [
+        "Shattered Katana"
+      ]
+    },
+    "enchantment": {
+      "added": [],
+      "removed": [
+        "Detonation"
+      ]
+    },
+    "murmur": {
+      "added": [],
+      "removed": [
+        "Ardour"
+      ]
+    },
+    "armor": {
+      "added": [],
+      "removed": [
+        "Black Diver"
+      ]
+    },
+    "talent": {
+      "added": [
+        "Strong Hold"
+      ],
+      "removed": [
+        "Armor Conserver",
+        "Blade Dancer",
+        "Champion's Regalia",
+        "Concussion",
+        "Defensive Reprisal",
+        "Disbelief",
+        "Down to your Level",
+        "Endurance Runner",
+        "Fast Blade",
+        "Grasp on Reality",
+        "Lasting Sorrow",
+        "Matador",
+        "Padded Armor",
+        "Ready or Not",
+        "Scaredy Cat",
+        "Shadow Overflow",
+        "Speed Emission",
+        "Steady Footing",
+        "Strong Stern",
+        "Termite",
+        "Thresher Claws",
+        "Wyvern's Claw",
+        "talent:bulldozer",
+        "talent:going-nowhere"
+      ]
+    },
+    "mantra_modifier": {
+      "added": [],
+      "removed": [
+        "Bloodless Gem",
+        "Blue Gem"
+      ]
+    },
+    "equipment": {
+      "added": [],
+      "removed": [
+        "Aegis of Enmity",
+        "Bastions of Enmity",
+        "Dark Pearls",
+        "Dawnfist's Ring",
+        "Hivelord Mask",
+        "Maestro's Ring",
+        "Moon Ring",
+        "Waning Ring",
+        "Warmaster's Medallion",
+        "Wartreads of Enmity"
+      ]
+    },
+    "boon": {
+      "added": [
+        "Autodidact"
+      ],
+      "removed": [
+        "Scrapper",
+        "Steadfast"
+      ]
+    },
+    "flaw": {
+      "added": [],
+      "removed": [
+        "Obvious"
+      ]
+    }
+  },
+  "talent_phases": {
+    "pre_talents": {
+      "added": [],
+      "removed": [
+        "Disbelief",
+        "Grasp on Reality",
+        "Martyr",
+        "Scaredy Cat"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Martyr",
+        "Strong Hold"
+      ],
+      "removed": [
+        "Armor Conserver",
+        "Blade Dancer",
+        "Champion's Regalia",
+        "Concussion",
+        "Defensive Reprisal",
+        "Down to your Level",
+        "Endurance Runner",
+        "Fast Blade",
+        "Lasting Sorrow",
+        "Matador",
+        "Padded Armor",
+        "Ready or Not",
+        "Shadow Overflow",
+        "Speed Emission",
+        "Steady Footing",
+        "Strong Stern",
+        "Termite",
+        "Thresher Claws",
+        "Wyvern's Claw",
+        "talent:bulldozer",
+        "talent:going-nowhere"
+      ]
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    1986,
+    2070
+  ]
+}

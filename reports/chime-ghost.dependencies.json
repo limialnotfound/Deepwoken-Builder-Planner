@@ -1,0 +1,136 @@
+{
+  "root": "talent:ghost",
+  "nodes": {
+    "talent:ghost": {
+      "name": "Ghost",
+      "requirements": {
+        "state": "verified",
+        "raw": "[Swift Rebound](#swift-rebound), [Evasive Expert](#evasive-expert), [Risky Moves](#risky-moves), 40 Agility",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "entity",
+              "key": "talent:swift-rebound",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:evasive-expert",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:risky-moves",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Agility",
+              "value": 40,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Butterfly"
+      },
+      "incompatible": []
+    },
+    "talent:swift-rebound": {
+      "name": "Swift Rebound",
+      "requirements": {
+        "state": "verified",
+        "raw": "15 Agility",
+        "expr": {
+          "op": "min",
+          "key": "Agility",
+          "value": 15,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Butterfly"
+      },
+      "incompatible": []
+    },
+    "talent:evasive-expert": {
+      "name": "Evasive Expert",
+      "requirements": {
+        "state": "verified",
+        "raw": "15 Agility, [Swift Rebound](#swift-rebound)",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "min",
+              "key": "Agility",
+              "value": 15,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:swift-rebound",
+              "value": null,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Butterfly"
+      },
+      "incompatible": []
+    },
+    "talent:risky-moves": {
+      "name": "Risky Moves",
+      "requirements": {
+        "state": "verified",
+        "raw": "25 Agility",
+        "expr": {
+          "op": "min",
+          "key": "Agility",
+          "value": 25,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Butterfly"
+      },
+      "incompatible": [
+        "talent:observation",
+        "talent:safety-dance"
+      ]
+    }
+  },
+  "cycles": [],
+  "unresolved": []
+}

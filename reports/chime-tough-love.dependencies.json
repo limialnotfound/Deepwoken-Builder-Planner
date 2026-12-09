@@ -1,0 +1,67 @@
+{
+  "root": "talent:tough-love",
+  "nodes": {
+    "talent:tough-love": {
+      "name": "Tough Love",
+      "requirements": {
+        "state": "verified",
+        "raw": "[Charismatic Cast](#charismatic-cast), 25 Charisma",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "entity",
+              "key": "talent:charismatic-cast",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Charisma",
+              "value": 25,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Charm Caster"
+      },
+      "incompatible": [
+        "talent:elemental-mentalist",
+        "talent:narcissist"
+      ]
+    },
+    "talent:charismatic-cast": {
+      "name": "Charismatic Cast",
+      "requirements": {
+        "state": "verified",
+        "raw": "25 Charisma",
+        "expr": {
+          "op": "min",
+          "key": "Charisma",
+          "value": 25,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Charm Caster"
+      },
+      "incompatible": []
+    }
+  },
+  "cycles": [],
+  "unresolved": []
+}

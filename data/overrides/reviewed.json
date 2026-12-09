@@ -1,0 +1,85 @@
+{
+  "weapon:messer": {
+    "revision": 228761,
+    "set": {
+      "requirements": {
+        "state": "verified",
+        "expr": {"op": "min", "key": "Medium Weapon", "value": 10}
+      },
+      "usage": {
+        "state": "verified",
+        "expr": {"op": "min", "key": "Medium Weapon", "value": 10}
+      },
+      "fields": {"damage": "20", "scaling": "MED: 5", "posture damage": "6"}
+    }
+  },
+  "armor:black-diver": {
+    "revision": 232860,
+    "set": {
+      "requirements": {
+        "state": "verified",
+        "expr": {"op": "and", "args": [
+          {"op": "min", "key": "Power", "value": 15},
+          {"op": "min", "key": "Willpower", "value": 10}
+        ]}
+      }
+    }
+  },
+  "oath:oathless": {
+    "revision": 230501,
+    "set": {
+      "requirements": {
+        "state": "verified",
+        "expr": {"op": "fact", "key": "oathless_obtained"}
+      }
+    }
+  },
+  "oath:bladeharper": {
+    "revision": 234121,
+    "set": {
+      "requirements": {
+        "state": "verified",
+        "expr": {"op": "and", "args": [
+          {"op": "or", "args": [
+            {"op": "min", "key": "Medium Weapon", "value": 75},
+            {"op": "min", "key": "Weapon Total", "value": 90}
+          ]},
+          {"op": "or", "args": [
+            {"op": "min", "key": "Agility", "value": 25},
+            {"op": "min", "key": "Strength", "value": 25}
+          ]},
+          {"op": "fact", "key": "bladeharper_reflection_defeated"}
+        ]}
+      }
+    }
+  },
+  "oath:silentheart": {
+    "revision": 235128,
+    "set": {
+      "requirements": {
+        "state": "verified",
+        "expr": {"op": "and", "args": [
+          {"op": "fact", "key": "attunementless"},
+          {"op": "min", "key": "Weapon Total", "value": 75},
+          {"op": "min", "key": "Strength", "value": 25},
+          {"op": "or", "args": [
+            {"op": "min", "key": "Charisma", "value": 25},
+            {"op": "min", "key": "Agility", "value": 25}
+          ]},
+          {"op": "fact", "key": "dreadstar_encounter"}
+        ]}
+      }
+    }
+  },
+  "origin:castaway": {
+    "revision": 231283,
+    "set": {"requirements": {"state": "none", "expr": {"op": "true"}}}
+  },
+  "talent:chain-of-perfection": {
+    "revision": 235773,
+    "set": {
+      "requirements": {"state": "verified", "expr": {"op": "fact", "key": "solo_flawless_boss_echo"}},
+      "fields": {"gameplay": "pve"}
+    }
+  }
+}

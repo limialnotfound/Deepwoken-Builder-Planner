@@ -1,0 +1,43 @@
+{
+  "pre": {
+    "Strength": 1,
+    "Fortitude": 90,
+    "Agility": 40,
+    "Intelligence": 0,
+    "Willpower": 30,
+    "Charisma": 1,
+    "Light Weapon": 0,
+    "Medium Weapon": 1,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 11,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "post": {
+    "Strength": 18,
+    "Fortitude": 65,
+    "Agility": 18,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 18,
+    "Light Weapon": 0,
+    "Medium Weapon": 18,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 18,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "power": 10,
+  "knowledge": 10,
+  "oath": null,
+  "prior_uses": 0,
+  "mode": "Pathfinder"
+}

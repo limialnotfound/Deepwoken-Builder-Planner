@@ -1,0 +1,10 @@
+{
+  "name": "Exoskeleton antes do Shrine",
+  "kind": "hybrid",
+  "race": "Felinor",
+  "weapon": "Battleaxe",
+  "pre_talents": ["Exoskeleton"],
+  "post_talents": ["Kick Off"],
+  "shrine": "require",
+  "weights": {"hp": 2, "efficiency": 4}
+}

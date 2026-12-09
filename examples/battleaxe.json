@@ -1,0 +1,11 @@
+{
+  "name": "Battleaxe de Felinor",
+  "kind": "hybrid",
+  "race": "Felinor",
+  "origin": "Castaway",
+  "weapon": "Battleaxe",
+  "attunements": [],
+  "minimum": {"Heavy Weapon": 40},
+  "shrine": "never",
+  "weights": {"damage": 0, "hp": 0, "pen": 0, "resistance": 0, "mobility": 0, "efficiency": 1}
+}

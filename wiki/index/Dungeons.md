@@ -1,0 +1,42 @@
+---
+title: Dungeons
+revid: 230821
+source: https://deepwoken.fandom.com/wiki/Dungeons
+license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
+categories: [Mechanics, Dungeons, Locations]
+---
+
+# Dungeons
+
+## Description
+
+A Dungeon is an isolated area in Deepwoken, typically for a boss fight or grinding area. Dungeons are unique; they teleport the player to a server (alone, or with a group depending on the dungeon), and isolates said player away from the rest of the game.
+
+The player is allowed to leave the dungeon either after a set goal is reached, if they die, or at any point, depending on the dungeon. Deepwoken labels the area as "Dungeon" in the top right area of your screen.
+
+All players within Dungeons automatically count as allies to each other.
+
+## List of Dungeons
+
+| Name | Type | Group/Solo | Description | Image |
+| --- | --- | --- | --- | --- |
+| [Boatman's Watch](<Boatman's_Watch.md>) | Boss | Both | Found far into the [Voidsea](Voidsea.md) marks the ritual grounds to summon [The Ferryman](The_Ferryman.md), a powerful [Krulian](Krulian.md) the player can challenge in a dueling waltz. |  |
+| [Carnival of Hearts](Carnival_of_Hearts.md) | World Event | Group | A brutal series of challenges hosted by [Aelita](Aelita.md) and [Tillian](Tillian.md). The ultimate goal for the player is to be the last one standing with merciless games such as Flaming Pomar, Beam Blitz, Ingredient Hunt, and Bomb Ball. |  |
+| [Duke Erisia's Laboratory](<Duke_Erisia's_Laboratory.md>) | Boss | Both | A heavily guarded section within [Duke Erisia's Manor](<Duke_Erisia's_Manor.md>) containing [The Duke](Duke_Ishamon_Erisia.md)'s experiments and the Forge of Sin. Can be accessed during the [Duke of Sin Quest.](Etris.md#duke-of-sin-quest) |  |
+| [Kingmaker's Isle](<Kingmaker's_Isle.md>) | World Event | Both | Starting from scratch, warriors all across Lumen give up their arms and are sent into a [Battle Royale](Battle_Royale.md) map taking place within the West. A free-for-all brawl where the only goal is to be the last one standing. |  |
+| [Merit Detainment Core](Merit_Detainment_Core.md) | Boss | Both | A meticulous prison deep below [Fort Merit](Fort_Merit.md) housing the mighty Commander of the 49th Legion, [Titus Fulminus Destellus](Titus_Fulminus_Destellus.md), and containing those the Authority wishes to extinguish. |  |
+| [New Kyrsa](Second_Layer/New_Kyrsa.md) | Grinding Area/Boss | Both | Deep within the [Second Layer](Second_Layer.md), a highly civilized city, home of the [Kyrsgarde](Kyrsgarde.md) remains under the enthrallment of the [Scion of Ethiron](Scion_of_Ethiron.md), which the player can defeat to collapse the floor. Accessed by defeating [Chaser, Scholar of the Crimson Contract](Chaser,_Scholar_of_the_Crimson_Contract.md), using the power of the [Reciprocal Bonecharm](Reciprocal_Bonecharm.md), or skipping the First Floor with the puzzles inside of [Firfire Caverns](Firfire_Caverns.md). |  |
+| [Lost Forge of Leiuna](Lost_Forge_of_Leiuna.md) | Boss/World Event | Both | In the isles of a now devastated volcano where great smiths forged the Imperators' arms, the [Interluminary Parasol](Interluminary_Parasol.md) makes it harvest towards the center of the [Lost Forge](Lost_Forge_of_Leiuna.md). Slay it before it spreads the horrors of [The Depths](The_Depths.md) to this ruined forge. |  |
+| [Saramaed Hollow](Saramaed_Hollow.md) | Dungeon Crawler | Both | Deep below [Miner's Landing](<Miner's_Landing.md>), a hollowed cavern with sprawled out sections containing monsters. Fueling the Deepdrill with ores will allow further progression and greater loot, at the risk of far stronger monsters and even some with earthly modifiers. |  |
+| [Temple Sparring Hall (Combat Training / Maestro)](<Temple_Sparring_Hall_(Dungeon).md>) | Training Area/Boss | Solo | A large sparring arena to hone the players ability, accessed by either challenging the [Maestro Evengarde Rest](Maestro_Evengarde_Rest.md) for a sparring match boss fight or by speaking to [Das](Das.md) and [Regarde](Regarde.md) for [Training Mode](Training_Mode.md). |  |
+| [Temple Sparring Hall (Temple of Mur)](<Temple_Sparring_Hall_(Temple_of_Mur).md>) | Boss | Solo | Within the [Temple of Mur](Temple_of_Mur.md), a hulking [Shogun](<Shogun_of_the_Prophet's_Guard_(Temple_of_Mur).md>) lays waste to those who dare defy [The Lord Regent](The_Lord_Regent.md) and trespass its mighty blade. This dungeon is only accessible through the [Vow of Iron](Vow_of_Iron.md) gamemode. |  |
+| [The Blade Within](The_Blade_Within.md) | Oath Obtainment | Solo | An area within the players mind in which an AI version of the player is to be defeated in order to obtain [Oath: Bladeharper](Oath%253A_Bladeharper.md). It can be accessed by speaking to any of the [Sky Statues](Sky_Statue.md) with the requirements to obtain Bladeharper. |  |
+| [The Cradle of Symphonies](The_Cradle_of_Symphonies.md) | Boss | Solo | A ruined ampitheatre in [Simforea](Simforea.md) with bells scattered across the area. It is accessed by speaking to [Knell](Knell,_The_Lunatic_Resonator.md), and serves as his boss fight. |  |
+| [The Diluvian Mechanism](The_Diluvian_Mechanism.md) | Challenge | Both | A wave-based monster slaying dungeon, down the halls of the [Marauder's Entrance](<Marauder's_Entrance.md>), featuring 50 waves of monsters and enemies. It can be accessed by interacting with the [Diluvian Mechanism](<Diluvian_Mechanism_(NPC).md>) in Marauder's Entrance. |  |
+| [The Ethironal Shrine](Second_Layer/The_Ethironal_Shrine.md) | Grinding Area/Boss | Both | The harsh winds of the Eternal Gale fog the First Floor of the [Second Layer](Second_Layer.md). Featuring unique monsters and enemies such as [Bonekeepers](Bone_Keeper.md), [Bounders](Bounder.md), and the merciless [Chaser, Scholar of the Crimson Contract](Chaser,_Scholar_of_the_Crimson_Contract.md). It can be accessed by jumping into the [First Layer](First_Layer.md)'s void above 50% HP, speaking to [Klaris Llfiend](Klaris_Llfiend,_Mother_of_Lights.md) above Power 10, or by using the [Ignition Deepdriller.](<The_Chariot's_Spire.md>) |  |
+| [The Scoundrel's Bounty](<The_Scoundrel's_Bounty.md>) | Tutorial | Solo | On the waters of the [Open Sea](Open_Sea.md) is the tutorial of _Deepwoken_, and the vessel for [Cap'n Orlandeaus](<Cap'n_Orlandeau.md>) crew. It can be accessed when first playing the game or by speaking to [The Captain](<Cap'n_Orlandeau.md>) in [Fragments of Self](Fragments_of_Self.md). |  |
+| [The Throne of Lies](The_Throne_of_Lies.md) | Boss | Solo | The final challenge for members of the [Circle of Honour](Circle_of_Honour.md). The Throne of Lies is a giant arena housing the [The Lord Regent](The_Lord_Regent.md), or better known as [Zi'eer, the Fourth Prophet](<Zi'eer,_the_Fourth_Prophet.md>) of [The Ministry](The_Ministry.md). This dungeon is only accessible through the [Vow of Iron](Vow_of_Iron.md) gamemode. |  |
+| [The Vat](The_Vat.md) | Challenge/Boss | Solo | A lab hidden in the [First Layer](First_Layer.md) which [The Gaunt Man](The_Gaunt_Man.md) runs their experiments and trials within. This three wave challenge has the player fight a [Fury Nautilodaunt](Fury_Nautilodaunt.md), [Prime Megalodaunt](Prime_Megalodaunt.md), and the multi headed [Deep Owl](Deep_Owl.md): [Parliament](Parliament.md). |  |
+| [Trial of One](Trial_of_One.md) | Progression Area | Solo | A hallway guarded by [The Ministry](The_Ministry.md) tucked inside of [Outpost Antumbra](Outpost_Antumbra.md). It challenges the player to fight waves of monsters at Power One. Can be accessed through the [Lone Warrior](Lone_Warrior.md) Origin, or by going to the basement of Outpost Antumbra at Power 1. |  |
+| [Vault of the Aureate](Vault_of_the_Aureate.md) | Boss | Solo | A vault hidden away in the back of [The Golden Rat](The_Golden_Rat.md) where the player can challenges [Dravik, The Rat King](Dravik,_The_Rat_King.md) to a duel, a required boss fight to bypass the barriers set around the [Etris Palace](Etris_Palace.md). This dungeon is only accessible through the [Vow of Iron](Vow_of_Iron.md) gamemode. |  |
+| [Widow's Wail Cemetery](<Widow's_Wail_Cemetery.md>) | Minigame | Both | A Hallowtide-exclusive dungeon taking place within a cemetery. Interacting with the ominous spire in the middle will replace all forms of combat with [Pumpkin Pitch](Pumpkin_Pitch.md) and spawn waves of [Gourdskippers](Gourdskipper.md) to defeat. Upon completion gain joy and earn themed rewards. |  |

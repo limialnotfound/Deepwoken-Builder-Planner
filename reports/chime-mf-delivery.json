@@ -1,0 +1,26 @@
+{
+  "url": "[link privado removido]",
+  "account": "[conta removida]",
+  "visibility": "private",
+  "private": true,
+  "multifaceted": true,
+  "selected_variant": "builds/pvp/umbra-multifaceted-chime-revisada-2.json",
+  "base": "s1-2ad133d0b7c3ff862779",
+  "state": "UNVERIFIED",
+  "missing_planned_talents": [],
+  "mantras": [
+    "Shadow Gun",
+    "Shadow Eruption",
+    "Rising Shadow",
+    "Palm Strike",
+    "Decimate",
+    "Shadow Assault",
+    "Reinforce"
+  ],
+  "export": "reports/chime-mf-builder-export.json",
+  "proof": "reports/chime-mf-private.png",
+  "guide": "reports/chime-mf-guia.md",
+  "initial_empty_record_defaulted_public": true,
+  "corrected_before_populating": true,
+  "tests_passed": 24
+}

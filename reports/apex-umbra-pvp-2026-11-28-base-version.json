@@ -1,0 +1,21 @@
+{
+  "python": "3.12.14",
+  "sqlite": "3.53.1",
+  "fts5": true,
+  "pydantic": true,
+  "ortools": true,
+  "source": "C:\\Users\\User\\Documents\\DeepwokenCodex\\sources\\deepwoken-wiki",
+  "source_exists": true,
+  "source_commit": "d8cae9eaba4b9225476a52bd4b85774747f4af0f",
+  "database": {
+    "schema": 1,
+    "version": "s1-2ad133d0b7c3ff862779",
+    "commit": "d8cae9eaba4b9225476a52bd4b85774747f4af0f",
+    "fts5": true,
+    "entities": 2309,
+    "pages": 2541,
+    "imported_at": "2026-11-26T15:31:35.742335+00:00",
+    "source": "C:\\Users\\User\\Documents\\DeepwokenCodex\\sources\\deepwoken-wiki"
+  },
+  "database_error": null
+}

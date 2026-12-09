@@ -1,0 +1,174 @@
+{
+  "root": "talent:reinforced-armor",
+  "nodes": {
+    "talent:reinforced-armor": {
+      "name": "Reinforced Armor",
+      "requirements": {
+        "state": "verified",
+        "raw": "[Battle Tendency](#battle-tendency), [Braced Collapse](#braced-collapse), [Moving Fortress](#moving-fortress), [Perseverance](#perseverance), 90 Fortitude",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "entity",
+              "key": "talent:battle-tendency",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:braced-collapse",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:moving-fortress",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "entity",
+              "key": "talent:perseverance",
+              "value": null,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Fortitude",
+              "value": 90,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Bastion"
+      },
+      "incompatible": []
+    },
+    "talent:battle-tendency": {
+      "name": "Battle Tendency",
+      "requirements": {
+        "state": "verified",
+        "raw": "15 Fortitude, 15 Willpower",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "min",
+              "key": "Fortitude",
+              "value": 15,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Willpower",
+              "value": 15,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Bastion"
+      },
+      "incompatible": []
+    },
+    "talent:braced-collapse": {
+      "name": "Braced Collapse",
+      "requirements": {
+        "state": "verified",
+        "raw": "25 Fortitude",
+        "expr": {
+          "op": "min",
+          "key": "Fortitude",
+          "value": 25,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Bastion"
+      },
+      "incompatible": []
+    },
+    "talent:moving-fortress": {
+      "name": "Moving Fortress",
+      "requirements": {
+        "state": "verified",
+        "raw": "5 Fortitude",
+        "expr": {
+          "op": "min",
+          "key": "Fortitude",
+          "value": 5,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Bastion"
+      },
+      "incompatible": []
+    },
+    "talent:perseverance": {
+      "name": "Perseverance",
+      "requirements": {
+        "state": "verified",
+        "raw": "30 Fortitude, 30 Willpower",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "min",
+              "key": "Fortitude",
+              "value": 30,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Willpower",
+              "value": 30,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Bastion"
+      },
+      "incompatible": []
+    }
+  },
+  "cycles": [],
+  "unresolved": []
+}

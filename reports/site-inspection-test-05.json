@@ -1,0 +1,2084 @@
+{
+  "ok": true,
+  "code": "INSPECTED",
+  "dom": [
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Open menu",
+      "type": "submit"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search",
+      "type": "search"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Account menu",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Build name",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Add tags",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Save & share",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Undo",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Redo",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "New build",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Wide workspace",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Stats",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Talents",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Mantras",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Weapons",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Equipment",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Summary",
+      "type": "button"
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Etrean",
+          "label": "Etrean (+2 AGL, +3 INT)"
+        },
+        {
+          "value": "Celtor",
+          "label": "Celtor (+2 INT, +3 CHA)"
+        },
+        {
+          "value": "Adret",
+          "label": "Adret (+2 WIL, +3 CHA)"
+        },
+        {
+          "value": "Canor",
+          "label": "Canor (+3 STR, +2 CHA)"
+        },
+        {
+          "value": "Gremor",
+          "label": "Gremor (+2 STR, +3 FTD)"
+        },
+        {
+          "value": "Khan",
+          "label": "Khan (+3 STR, +2 AGL)"
+        },
+        {
+          "value": "Felinor",
+          "label": "Felinor (+3 AGL, +2 CHA)"
+        },
+        {
+          "value": "Chrysid",
+          "label": "Chrysid (+2 AGL, +3 CHA)"
+        },
+        {
+          "value": "Vesperian",
+          "label": "Vesperian (+3 FTD, +2 WIL)"
+        },
+        {
+          "value": "Capra",
+          "label": "Capra (+3 INT, +2 WIL)"
+        },
+        {
+          "value": "Ganymede",
+          "label": "Ganymede (+2 INT, +3 WIL)"
+        },
+        {
+          "value": "Tiran",
+          "label": "Tiran (+3 AGL, +2 WIL)"
+        },
+        {
+          "value": "Drakkard",
+          "label": "Drakkard (+2 AGL, +3 FTD)"
+        },
+        {
+          "value": "Kiron",
+          "label": "Kiron (+3 AGL, +2 INT)"
+        },
+        {
+          "value": "Lightborn",
+          "label": "Lightborn (+2 STR, +2 FTD, +2 AGL, +2 INT, +2 WIL, +2 CHA)"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Oathless",
+          "label": "Oathless (No Stat Requirement)"
+        },
+        {
+          "value": "Blindseer",
+          "label": "Blindseer (40 WLL)"
+        },
+        {
+          "value": "Visionshaper",
+          "label": "Visionshaper (50 CHA)"
+        },
+        {
+          "value": "Starkindred",
+          "label": "Starkindred (40 STR)"
+        },
+        {
+          "value": "Arcwarder",
+          "label": "Arcwarder (20 FIR + 20 LTN + 20 FTD)"
+        },
+        {
+          "value": "Jetstriker",
+          "label": "Jetstriker (50 AGL)"
+        },
+        {
+          "value": "Linkstrider",
+          "label": "Linkstrider (No Stat Requirement)"
+        },
+        {
+          "value": "Dawnwalker",
+          "label": "Dawnwalker (LVL 15)"
+        },
+        {
+          "value": "Contractor",
+          "label": "Contractor (No Stat Requirement)"
+        },
+        {
+          "value": "Silentheart",
+          "label": "Silentheart ((comb. 75 WEP) + (25 STR) + (25 AGL or CHA))"
+        },
+        {
+          "value": "Fadetrimmer",
+          "label": "Fadetrimmer (LVL 12)"
+        },
+        {
+          "value": "Saltchemist",
+          "label": "Saltchemist (75 INT)"
+        },
+        {
+          "value": "Chainwarden",
+          "label": "Chainwarden (comb. 40 STR, FTD, WLL)"
+        },
+        {
+          "value": "Bladeharper",
+          "label": "Bladeharper ((75 MED or comb. 90 WEP) + (25 STR or AGL))"
+        },
+        {
+          "value": "Saintsworn",
+          "label": "Saintsworn (15 FIR + 15 ICE + 15 LTN + 15 WND + 15 SDW)"
+        },
+        {
+          "value": "Soulbreaker",
+          "label": "Soulbreaker (comb. 50 WLL, CHA)"
+        },
+        {
+          "value": "Blightsurger",
+          "label": "Blightsurger ((comb. 80 STR, FTD, AGL) + (40 WND or LTN))"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "Ardour",
+          "label": "Ardour"
+        },
+        {
+          "value": "Rhythm",
+          "label": "Rhythm"
+        },
+        {
+          "value": "Tacet",
+          "label": "Tacet"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "Castaway",
+          "label": "Castaway"
+        },
+        {
+          "value": "Authority Ensign",
+          "label": "Authority Ensign"
+        },
+        {
+          "value": "Deepbound",
+          "label": "Deepbound"
+        },
+        {
+          "value": "Ignition Delver",
+          "label": "Ignition Delver"
+        },
+        {
+          "value": "Lone Warrior",
+          "label": "Lone Warrior"
+        },
+        {
+          "value": "Voidwalker",
+          "label": "Voidwalker"
+        },
+        {
+          "value": "Justicar",
+          "label": "Justicar"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Blood Scourge",
+          "label": "Blood Scourge"
+        },
+        {
+          "value": "Crazy Slots",
+          "label": "Crazy Slots"
+        },
+        {
+          "value": "Chorus Divide",
+          "label": "Chorus Divide"
+        },
+        {
+          "value": "Dimensional Travel",
+          "label": "Dimensional Travel"
+        },
+        {
+          "value": "Gravity Field",
+          "label": "Gravity Field"
+        },
+        {
+          "value": "Jar Of Souls",
+          "label": "Jar Of Souls"
+        },
+        {
+          "value": "Paralytic Dust",
+          "label": "Paralytic Dust"
+        },
+        {
+          "value": "Payback",
+          "label": "Payback"
+        },
+        {
+          "value": "Portals",
+          "label": "Portals"
+        },
+        {
+          "value": "Preservation",
+          "label": "Preservation"
+        },
+        {
+          "value": "Resurrection",
+          "label": "Resurrection"
+        },
+        {
+          "value": "Run It Back",
+          "label": "Run It Back"
+        },
+        {
+          "value": "Sacred Field",
+          "label": "Sacred Field"
+        },
+        {
+          "value": "Shard Bow",
+          "label": "Shard Bow"
+        },
+        {
+          "value": "Skeleton Key",
+          "label": "Skeleton Key"
+        },
+        {
+          "value": "Smite",
+          "label": "Smite"
+        },
+        {
+          "value": "Smokescreen",
+          "label": "Smokescreen"
+        },
+        {
+          "value": "Teleportation",
+          "label": "Teleportation"
+        },
+        {
+          "value": "Wind Up",
+          "label": "Wind Up"
+        }
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Strength",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Strength",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Strength",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Fortitude",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Fortitude",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Fortitude",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Agility",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Agility",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Agility",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Intelligence",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Intelligence",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Intelligence",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Willpower",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Willpower",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Willpower",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Charisma",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Charisma",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Charisma",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Heavy Wep.",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Heavy Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Heavy Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Medium Wep.",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Medium Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Medium Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Light Wep.",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Light Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Light Wep.",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Flamecharm",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Flamecharm",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Flamecharm",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Frostdraw",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Frostdraw",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Frostdraw",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Thundercall",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Thundercall",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Thundercall",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Galebreathe",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Galebreathe",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Galebreathe",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Shadowcast",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Shadowcast",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Shadowcast",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Ironsing",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Ironsing",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Ironsing",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Bloodrend",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Bloodrend",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Bloodrend",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Vitality",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Vitality",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Vitality",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Erudition",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Erudition",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Erudition",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Proficiency",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Proficiency",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Proficiency",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Songchant",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Increase Songchant",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Decrease Songchant",
+      "type": "button"
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Autodidact",
+          "label": "Autodidact"
+        },
+        {
+          "value": "Gourmet",
+          "label": "Gourmet"
+        },
+        {
+          "value": "Maverick",
+          "label": "Maverick"
+        },
+        {
+          "value": "Packmule",
+          "label": "Packmule"
+        },
+        {
+          "value": "Scrapper",
+          "label": "Scrapper"
+        },
+        {
+          "value": "Sly",
+          "label": "Sly"
+        },
+        {
+          "value": "Steadfast",
+          "label": "Steadfast"
+        },
+        {
+          "value": "Survivalist",
+          "label": "Survivalist"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Autodidact",
+          "label": "Autodidact"
+        },
+        {
+          "value": "Gourmet",
+          "label": "Gourmet"
+        },
+        {
+          "value": "Maverick",
+          "label": "Maverick"
+        },
+        {
+          "value": "Packmule",
+          "label": "Packmule"
+        },
+        {
+          "value": "Scrapper",
+          "label": "Scrapper"
+        },
+        {
+          "value": "Sly",
+          "label": "Sly"
+        },
+        {
+          "value": "Steadfast",
+          "label": "Steadfast"
+        },
+        {
+          "value": "Survivalist",
+          "label": "Survivalist"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Blind",
+          "label": "Blind"
+        },
+        {
+          "value": "Deficient",
+          "label": "Deficient"
+        },
+        {
+          "value": "Fugitive",
+          "label": "Fugitive"
+        },
+        {
+          "value": "Glutton",
+          "label": "Glutton"
+        },
+        {
+          "value": "Haemophilia",
+          "label": "Haemophilia"
+        },
+        {
+          "value": "Manic",
+          "label": "Manic"
+        },
+        {
+          "value": "Obvious",
+          "label": "Obvious"
+        },
+        {
+          "value": "Simple",
+          "label": "Simple"
+        },
+        {
+          "value": "Squeamish",
+          "label": "Squeamish"
+        },
+        {
+          "value": "Vegetarian",
+          "label": "Vegetarian"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Blind",
+          "label": "Blind"
+        },
+        {
+          "value": "Deficient",
+          "label": "Deficient"
+        },
+        {
+          "value": "Fugitive",
+          "label": "Fugitive"
+        },
+        {
+          "value": "Glutton",
+          "label": "Glutton"
+        },
+        {
+          "value": "Haemophilia",
+          "label": "Haemophilia"
+        },
+        {
+          "value": "Manic",
+          "label": "Manic"
+        },
+        {
+          "value": "Obvious",
+          "label": "Obvious"
+        },
+        {
+          "value": "Simple",
+          "label": "Simple"
+        },
+        {
+          "value": "Squeamish",
+          "label": "Squeamish"
+        },
+        {
+          "value": "Vegetarian",
+          "label": "Vegetarian"
+        }
+      ]
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Blind",
+          "label": "Blind"
+        },
+        {
+          "value": "Deficient",
+          "label": "Deficient"
+        },
+        {
+          "value": "Fugitive",
+          "label": "Fugitive"
+        },
+        {
+          "value": "Glutton",
+          "label": "Glutton"
+        },
+        {
+          "value": "Haemophilia",
+          "label": "Haemophilia"
+        },
+        {
+          "value": "Manic",
+          "label": "Manic"
+        },
+        {
+          "value": "Obvious",
+          "label": "Obvious"
+        },
+        {
+          "value": "Simple",
+          "label": "Simple"
+        },
+        {
+          "value": "Squeamish",
+          "label": "Squeamish"
+        },
+        {
+          "value": "Vegetarian",
+          "label": "Vegetarian"
+        }
+      ]
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Shrine of Order",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Shrine of Mastery",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Save Pre-Shrine",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Load Pre-Shrine",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Save Post-Shrine",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Load Post-Shrine",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "New Build",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "❤ Had a tough day?",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Import build from Deepwoken",
+      "type": "submit"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search obtainable talents",
+      "type": "search"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Filters",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Rare▾",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Common▾",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Quest▾",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Murmur▾",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Origin▾",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search obtained talents",
+      "type": "search"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Filters",
+      "type": "submit"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Sort talents alphabetically",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Compare with an in-game build",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search mantras...",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Compare",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Choose a weapon",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "0 stars",
+      "type": "radio"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "1 star",
+      "type": "radio"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "2 stars",
+      "type": "radio"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "3 stars",
+      "type": "radio"
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "",
+          "label": "None"
+        },
+        {
+          "value": "DMG%",
+          "label": "DMG%"
+        },
+        {
+          "value": "PEN%",
+          "label": "PEN%"
+        },
+        {
+          "value": "WGT%",
+          "label": "WGT%"
+        }
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Choose a weapon first",
+      "type": "text"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Choose a weapon first",
+      "type": "text"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Weapon stats",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "PvEEnemy hits to kill",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Custom",
+      "type": "submit"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search enemies",
+      "type": "search"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "PvE DVM percent",
+      "type": "number"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Enemy HP override",
+      "type": "number"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Enemy resistance override",
+      "type": "number"
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": "Monster attunement",
+      "type": "select-one",
+      "options": [
+        {
+          "value": "None",
+          "label": "None"
+        },
+        {
+          "value": "Flamewreathed",
+          "label": "Flamewreathed"
+        },
+        {
+          "value": "Frostmantle",
+          "label": "Frostmantle"
+        },
+        {
+          "value": "Galeforce",
+          "label": "Galeforce"
+        },
+        {
+          "value": "Thunderstruck",
+          "label": "Thunderstruck"
+        },
+        {
+          "value": "Shadowmeld",
+          "label": "Shadowmeld"
+        }
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Reset adjustments",
+      "type": "submit"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": "Search damage modifiers",
+      "type": "search"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Show notes",
+      "type": "button"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "checkbox"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Ears slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Head slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Face slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Arms slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Torso slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Legs slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "None",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Ring 1 slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Ring 2 slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Ring 3 slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Empty Ring 4 slot",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Optimize EHP for all equipment",
+      "type": "button"
+    },
+    {
+      "tag": "SELECT",
+      "role": null,
+      "name": null,
+      "type": "select-one",
+      "options": [
+        {
+          "value": "physical",
+          "label": "Physical"
+        },
+        {
+          "value": "attunement",
+          "label": "Attunement"
+        }
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "role": null,
+      "name": null,
+      "type": "number"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "EHP vs Physical220 EHP (220 HP @ 0.0% DR)",
+      "type": "button"
+    },
+    {
+      "tag": "TEXTAREA",
+      "role": null,
+      "name": "Notes…",
+      "type": "textarea"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Per physical type",
+      "type": "button"
+    },
+    {
+      "tag": "BUTTON",
+      "role": null,
+      "name": "Per attunement",
+      "type": "button"
+    }
+  ],
+  "network": [
+    {
+      "method": "GET",
+      "path": "/builder",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/report.zARm86Q0.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/voteErrors.CC0GBcxJ.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/VisibilityQuickButtons.OsHgcSyJ.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/TagSelector.DtVwseH9.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CommentsPanel.CnP1BD4j.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Panel.B7AGNafb.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/useHoverTooltip.CuxXw5W9.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/ChoiceTabs.DVt_3lo_.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/SearchField.Ch4LtB5P.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/MantraTooltipContent.BbgXopVa.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/WikiReqChips.F1mCygHD.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/PipDots.BtkdEhmn.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/MjQbPlHp.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/DlAUqK2U.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/BAGdfGR-.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/DR99yX30.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Cmg-68wP.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Dqo3K_20.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/BOX1lW9x.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/DZ9ESzT2.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/DjH3N0LK.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Dlipheqp.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/BhnpnvLf.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Mz8bsWye.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CAY4uGU5.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/B47cYgay.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/Kx05VHFL.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/D35jssFe.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CgdK48L7.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/BUNwRXop.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CUlgDqTQ.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/C1QU6AiT.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/c-91EC1e.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/BRHfuFHw.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CuA5Ivyq.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/gVNMJMs1.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/fgGUz6wZ.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/8Zuojcp9.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CcAtX7ht.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/COXXbkPa.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CMxWGHG-.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/B4y_WI5R.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/U4ATDioN.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/CqCts_6A.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/6Y5K_c2V.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/bXqMrCRh.js",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/menu.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/favicon.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/shrineicon.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/discord.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/alphabetical.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/weapons/sword.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/borderthin.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/border.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/journal_panel.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/background.png",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/builder.C5DOqnOF.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/_nuxt/default.BOIpIM0m.css",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/proxy/users/me",
+      "status": 401
+    },
+    {
+      "method": "GET",
+      "path": "/api/proxy/builds/tags",
+      "status": 200
+    }
+  ],
+  "storage": {
+    "localStorageKeys": 1,
+    "sessionStorageKeys": 0,
+    "indexedDbNames": [],
+    "nativeV3DraftCandidates": 0
+  },
+  "api": {
+    "observed": [
+      {
+        "method": "GET",
+        "path": "/api/proxy/users/me",
+        "status": 401
+      },
+      {
+        "method": "GET",
+        "path": "/api/proxy/builds/tags",
+        "status": 200
+      }
+    ],
+    "directWrites": "disabled: no verified create-private contract"
+  },
+  "scripts": [
+    "https://deepwoken.co/_nuxt/COXXbkPa.js"
+  ],
+  "process_ms": 2992
+}

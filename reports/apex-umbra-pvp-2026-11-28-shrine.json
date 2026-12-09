@@ -1,0 +1,93 @@
+{
+  "pre": {
+    "Strength": 1,
+    "Fortitude": 90,
+    "Agility": 40,
+    "Intelligence": 0,
+    "Willpower": 30,
+    "Charisma": 1,
+    "Light Weapon": 0,
+    "Medium Weapon": 1,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 11,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "post": {
+    "Strength": 18,
+    "Fortitude": 65,
+    "Agility": 18,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 18,
+    "Light Weapon": 0,
+    "Medium Weapon": 18,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 18,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "final": {
+    "Strength": 25,
+    "Fortitude": 67,
+    "Agility": 25,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 25,
+    "Light Weapon": 0,
+    "Medium Weapon": 90,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 80,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "eligible": [
+    "Strength",
+    "Fortitude",
+    "Agility",
+    "Willpower",
+    "Charisma",
+    "Medium Weapon",
+    "Shadowcast"
+  ],
+  "refund": 1,
+  "alternatives": [],
+  "errors": [],
+  "warnings": [
+    "a redistribuição excedente quando o piso de perda é atingido é inferida"
+  ],
+  "certainty": "estimated",
+  "points": {
+    "pre": {
+      "available": 170,
+      "invested": 164,
+      "remaining": 6,
+      "racial_and_primary_grants": 10
+    },
+    "post": {
+      "available": 170,
+      "invested": 163,
+      "remaining": 7,
+      "racial_and_primary_grants": 10
+    },
+    "final": {
+      "available": 320,
+      "invested": 320,
+      "remaining": 0,
+      "racial_and_primary_grants": 10
+    }
+  },
+  "source": "index/Deep_Shrines/Shrine_of_Order.md"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Apex PvP Alloyed 2026-11-28",
+  "kind": "pvp",
+  "race": "Khan",
+  "origin": "Castaway",
+  "oath": "Bladeharper",
+  "weapon": "Alloyed Katana",
+  "attunements": [
+    "Shadowcast"
+  ],
+  "shrine": "require",
+  "talents": [
+    "Exoskeleton",
+    "To The Finish",
+    "Spine Cutter",
+    "Tough Love",
+    "Dark God",
+    "Dark Rift",
+    "Singularity",
+    "Fear the Dark",
+    "Dark Synergy",
+    "talent:speed-demon"
+  ],
+  "preferred_talents": [
+    "Reinforced Armor"
+  ],
+  "forbidden": [
+    "Observation",
+    "Safety Dance",
+    "Elemental Mentalist",
+    "Narcissist",
+    "Sightless Still",
+    "Berserk",
+    "Conditioned Runner"
+  ],
+  "mantras": [
+    "Shadow Gun",
+    "Shadow Eruption",
+    "Rising Shadow",
+    "Shadow Assault",
+    "Reinforce"
+  ],
+  "minimum": {
+    "Strength": 25,
+    "Fortitude": 65,
+    "Agility": 25,
+    "Charisma": 25,
+    "Medium Weapon": 75,
+    "Shadowcast": 80
+  },
+  "maximum": {
+    "Light Weapon": 0,
+    "Heavy Weapon": 0
+  },
+  "traits": {
+    "Vitality": 6,
+    "Proficiency": 3,
+    "Erudition": 3
+  },
+  "weights": {
+    "hp": 7,
+    "resistance": 8,
+    "damage": 8,
+    "pen": 7,
+    "mobility": 5,
+    "efficiency": 5
+  },
+  "facts": {},
+  "pre_talents": [
+    "Reinforced Armor",
+    "Ghost"
+  ],
+  "multifaceted": true
+}

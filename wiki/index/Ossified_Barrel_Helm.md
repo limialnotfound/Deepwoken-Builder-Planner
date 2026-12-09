@@ -1,0 +1,40 @@
+---
+title: Ossified Barrel Helm
+revid: 233688
+source: https://deepwoken.fandom.com/wiki/Ossified_Barrel_Helm
+license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
+categories: [Pathfinder Exclusive, Head, Equipment, Helmets, Craftable, Equipment with Talents, Equipment with Exclusive Talents]
+---
+
+# Ossified Barrel Helm
+
+| Ossified Barrel Helm | |
+|---|---|
+| type | Head |
+| rarity | Uncommon |
+| selling price | 14 |
+| weight | 1 |
+| innate stats | +5 Health , +1 Uncommon Pip |
+| innate talent | Tenacity |
+| bankable | Yes |
+| droppable | Yes |
+| enchantable | Only on craft[1] |
+| pass down | Yes |
+| obtainment | Crafting 1 Barrel Helm + 1 Etherbound Codex + 1 Ethereal Osseous Plate at the Lost Forge of Leiuna |
+| description | A sturdy helmet shaped like a barrel. |
+
+Variants: [Hardened Barrel Helm](Hardened_Barrel_Helm.md)
+
+**[Pathfinder](Pathfinder.md) Exclusive**  
+You are currently viewing the version of this content that only applies to the **[Pathfinder](Pathfinder.md)** gamemode.  
+For its gameplay counterpart in **[Vow of Iron](Vow_of_Iron.md)**, use the above navigation.
+
+## Description
+
+The Ossified Barrel Helm is an **unenchantable**[\[1\]](#cite-note-unenchantable-1) [Equipment](Equipment.md) item under the "Head" category.
+
+The [Tenacity](Talents.md#tenacity) Talent heavily reduces guardbreak stun duration.
+
+## References
+
+1.  ↑ [1.0](#cite-ref-unenchantable-1-0) [1.1](#cite-ref-unenchantable-1-1) This equipment item cannot be [enchanted](Enchantments.md) via [Enchant Grease](Enchant_Grease.md), but there is an extremely small chance that it may be enchanted with a non-exclusive Equipment Enchantment upon being crafted.

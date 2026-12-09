@@ -1,0 +1,115 @@
+{
+  "left": "Umbra Duelist - Bastion",
+  "right": "Umbra Pursuer - Crypt Jetstriker",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {
+    "Fortitude": {
+      "left": 67,
+      "right": 98,
+      "delta": 31
+    },
+    "Agility": {
+      "left": 25,
+      "right": 50,
+      "delta": 25
+    },
+    "Willpower": {
+      "left": 18,
+      "right": 12,
+      "delta": -6
+    },
+    "Medium Weapon": {
+      "left": 90,
+      "right": 0,
+      "delta": -90
+    },
+    "Heavy Weapon": {
+      "left": 0,
+      "right": 40,
+      "delta": 40
+    }
+  },
+  "selections": {
+    "oath": {
+      "added": [
+        "Oath: Jetstriker"
+      ],
+      "removed": [
+        "Oath: Bladeharper"
+      ]
+    },
+    "weapon": {
+      "added": [
+        "Crypt Blade"
+      ],
+      "removed": [
+        "Shattered Katana"
+      ]
+    }
+  },
+  "talent_phases": {
+    "pre_talents": {
+      "added": [],
+      "removed": [
+        "Braced Collapse",
+        "Evasive Expert",
+        "Ghost",
+        "Moving Fortress",
+        "Reinforced Armor",
+        "Risky Moves",
+        "Scaredy Cat",
+        "Swift Rebound"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Braced Collapse",
+        "Evasive Expert",
+        "Ghost",
+        "Moving Fortress",
+        "Reinforced Armor",
+        "Risky Moves",
+        "Scaredy Cat",
+        "Swift Rebound"
+      ],
+      "removed": []
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    2109,
+    1979
+  ]
+}

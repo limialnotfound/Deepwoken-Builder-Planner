@@ -1,0 +1,113 @@
+{
+  "pre": {
+    "Strength": 4,
+    "Fortitude": 90,
+    "Agility": 40,
+    "Intelligence": 0,
+    "Willpower": 30,
+    "Charisma": 1,
+    "Light Weapon": 0,
+    "Medium Weapon": 1,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 11,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "post": {
+    "Strength": 18,
+    "Fortitude": 65,
+    "Agility": 18,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 18,
+    "Light Weapon": 0,
+    "Medium Weapon": 18,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 18,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "final": {
+    "Strength": 25,
+    "Fortitude": 67,
+    "Agility": 25,
+    "Intelligence": 0,
+    "Willpower": 18,
+    "Charisma": 25,
+    "Light Weapon": 0,
+    "Medium Weapon": 90,
+    "Heavy Weapon": 0,
+    "Flamecharm": 0,
+    "Frostdraw": 0,
+    "Thundercall": 0,
+    "Galebreathe": 0,
+    "Shadowcast": 80,
+    "Ironsing": 0,
+    "Bloodrend": 0
+  },
+  "eligible": [
+    "Strength",
+    "Fortitude",
+    "Agility",
+    "Willpower",
+    "Charisma",
+    "Medium Weapon",
+    "Shadowcast"
+  ],
+  "refund": 4,
+  "alternatives": [
+    {
+      "Strength": 20,
+      "Fortitude": 65,
+      "Agility": 19,
+      "Intelligence": 0,
+      "Willpower": 17,
+      "Charisma": 17,
+      "Light Weapon": 0,
+      "Medium Weapon": 17,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 17,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "a wiki não especifica a base da média para bônus raciais participantes",
+    "a redistribuição excedente quando o piso de perda é atingido é inferida"
+  ],
+  "certainty": "estimated",
+  "points": {
+    "pre": {
+      "available": 165,
+      "invested": 162,
+      "remaining": 3,
+      "racial_and_primary_grants": 15
+    },
+    "post": {
+      "available": 165,
+      "invested": 158,
+      "remaining": 7,
+      "racial_and_primary_grants": 15
+    },
+    "final": {
+      "available": 315,
+      "invested": 315,
+      "remaining": 0,
+      "racial_and_primary_grants": 15
+    }
+  },
+  "source": "index/Deep_Shrines/Shrine_of_Order.md"
+}

@@ -1,0 +1,33 @@
+---
+title: Brow Stud
+revid: 221607
+source: https://deepwoken.fandom.com/wiki/Brow_Stud
+license: CC BY-SA 3.0 (content derived from the Deepwoken Wiki)
+categories: [Equipment, Face, Piercings]
+---
+
+# Brow Stud
+
+| Brow Stud | |
+|---|---|
+| type | Face |
+| rarity | Rare |
+| selling price | 25 |
+| requirements | N/A |
+| weight | 0.5 |
+| innate stats | +1 Health |
+| innate talent | N/A |
+| bankable | Yes |
+| droppable | Yes |
+| enchantable | No |
+| pass down | Yes |
+| obtainment | Sold by Traan Zakshun for 35 Chests from:, The Ferryman (Winter), Aelita, Depths Island Sea Events, Faction Ambushes (The Divers), Grudge chest, Hell Mode brown chests, Scyphozia, Jobs:, Scyphozia jobs |
+| description | That's metal. |
+
+## Description
+
+The Brow Stud is an [Equipment](Equipment.md) item under the "Face" category.
+
+## Trivia
+
+-   This was released alongside the **Brow Stud**, [Dermal Stud](Dermal_Stud.md), [Moon Brow Rings](Moon_Brow_Rings.md), [Moon Dermal Rings](Moon_Dermal_Rings.md), [Moon Lip Ring](Moon_Lip_Ring.md), [Moon Septum Ring](Moon_Septum_Ring.md), [Nose Stud](Nose_Stud.md), and [Snakebite Studs](Snakebite_Studs.md) on the [October 18th, 2025](Version_History/2025.md#october-18th-2025) update.

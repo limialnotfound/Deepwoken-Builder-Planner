@@ -1,0 +1,64 @@
+{
+  "root": "talent:grand-feast",
+  "nodes": {
+    "talent:grand-feast": {
+      "name": "Grand Feast",
+      "requirements": {
+        "state": "verified",
+        "raw": "[Carnivore](#carnivore)",
+        "expr": {
+          "op": "entity",
+          "key": "talent:carnivore",
+          "value": null,
+          "args": []
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Apex Predator"
+      },
+      "incompatible": []
+    },
+    "talent:carnivore": {
+      "name": "Carnivore",
+      "requirements": {
+        "state": "verified",
+        "raw": "5 Strength, 5 Willpower",
+        "expr": {
+          "op": "and",
+          "key": null,
+          "value": null,
+          "args": [
+            {
+              "op": "min",
+              "key": "Strength",
+              "value": 5,
+              "args": []
+            },
+            {
+              "op": "min",
+              "key": "Willpower",
+              "value": 5,
+              "args": []
+            }
+          ]
+        }
+      },
+      "source": {
+        "title": "Talents",
+        "url": "https://deepwoken.fandom.com/wiki/Talents",
+        "path": "index/Talents.md",
+        "revision": 235773,
+        "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+        "section": "Apex Predator"
+      },
+      "incompatible": []
+    }
+  },
+  "cycles": [],
+  "unresolved": []
+}

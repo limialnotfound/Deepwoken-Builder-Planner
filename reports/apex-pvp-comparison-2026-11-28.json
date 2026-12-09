@@ -1,0 +1,90 @@
+{
+  "left": "Apex PvP Shattered 2026-11-28",
+  "right": "Apex PvP Alloyed 2026-11-28",
+  "versions": [
+    "s1-2ad133d0b7c3ff862779",
+    "s1-2ad133d0b7c3ff862779"
+  ],
+  "attributes": {
+    "Strength": {
+      "left": 25,
+      "right": 30,
+      "delta": 5
+    },
+    "Fortitude": {
+      "left": 67,
+      "right": 77,
+      "delta": 10
+    },
+    "Medium Weapon": {
+      "left": 90,
+      "right": 75,
+      "delta": -15
+    }
+  },
+  "selections": {
+    "weapon": {
+      "added": [
+        "Alloyed Katana"
+      ],
+      "removed": [
+        "Shattered Katana"
+      ]
+    },
+    "talent": {
+      "added": [
+        "Strong Hold"
+      ],
+      "removed": []
+    }
+  },
+  "talent_phases": {
+    "pre_talents": {
+      "added": [],
+      "removed": [
+        "Martyr"
+      ]
+    },
+    "talents": {
+      "added": [],
+      "removed": []
+    },
+    "post_talents": {
+      "added": [
+        "Martyr",
+        "Strong Hold"
+      ],
+      "removed": []
+    }
+  },
+  "objectives": [
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    },
+    {
+      "damage": 8,
+      "hp": 7,
+      "pen": 7,
+      "resistance": 8,
+      "mobility": 5,
+      "efficiency": 5
+    }
+  ],
+  "shrine": [
+    true,
+    true
+  ],
+  "validation": [
+    "UNVERIFIED",
+    "UNVERIFIED"
+  ],
+  "scores": [
+    1955,
+    2070
+  ]
+}

@@ -1,0 +1,1007 @@
+[
+  {
+    "id": "talent:bulldozer",
+    "name": "_Bulldozer_",
+    "category": "talent",
+    "requirements": "25 Strength",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Raging Bull"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:going-nowhere",
+    "name": "_Going Nowhere_",
+    "category": "talent",
+    "requirements": "25 Strength, 25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Pursuer"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:speed-demon",
+    "name": "_Speed Demon_",
+    "category": "talent",
+    "requirements": "25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vigil Swordsman"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:armor-conserver",
+    "name": "Armor Conserver",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 8",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Natural Armor"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:battle-tendency",
+    "name": "Battle Tendency",
+    "category": "talent",
+    "requirements": "15 Fortitude, 15 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bastion"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:bear-trap",
+    "name": "Bear Trap",
+    "category": "talent",
+    "requirements": "20 Strength, 20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vigil Swordsman"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:blade-dancer",
+    "name": "Blade Dancer",
+    "category": "talent",
+    "requirements": "25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vigil Swordsman"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:braced-collapse",
+    "name": "Braced Collapse",
+    "category": "talent",
+    "requirements": "25 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bastion"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:breathing-exercise",
+    "name": "Breathing Exercise",
+    "category": "talent",
+    "requirements": "5 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Mental Fortress"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:callout",
+    "name": "Callout",
+    "category": "talent",
+    "requirements": "20 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Leader"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:cap-artist",
+    "name": "Cap Artist",
+    "category": "talent",
+    "requirements": "25 Agility, 5 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Thief"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:carnivore",
+    "name": "Carnivore",
+    "category": "talent",
+    "requirements": "5 Strength, 5 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Apex Predator"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:champion-s-regalia",
+    "name": "Champion's Regalia",
+    "category": "talent",
+    "requirements": "25 Strength",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Champion"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:charismatic-cast",
+    "name": "Charismatic Cast",
+    "category": "talent",
+    "requirements": "25 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Charm Caster"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:comeback-kid",
+    "name": "Comeback Kid",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 8",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Limitbreaker"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:concussion",
+    "name": "Concussion",
+    "category": "talent",
+    "requirements": "20 Strength, 15 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:concussive-force",
+    "name": "Concussive Force",
+    "category": "talent",
+    "requirements": "15 Strength",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:dancing-guard",
+    "name": "Dancing Guard",
+    "category": "talent",
+    "requirements": "55 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bulwark"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:dark-god",
+    "name": "Dark God",
+    "category": "talent",
+    "requirements": "20 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Darksiphon"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:dark-hours",
+    "name": "Dark Hours",
+    "category": "talent",
+    "requirements": "35 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Darksiphon"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:defensive-reprisal",
+    "name": "Defensive Reprisal",
+    "category": "talent",
+    "requirements": "65 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bulwark"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:down-to-your-level",
+    "name": "Down to your Level",
+    "category": "talent",
+    "requirements": "60 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bulwark"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:dragon-s-song",
+    "name": "Dragon's Song",
+    "category": "talent",
+    "requirements": "None",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:endurance-runner",
+    "name": "Endurance Runner",
+    "category": "talent",
+    "requirements": "25 Fortitude, 25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Alley Cat"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:exoskeleton",
+    "name": "Exoskeleton",
+    "category": "talent",
+    "requirements": "40 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Freak of Nature"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:fast-blade",
+    "name": "Fast Blade",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Nimble Blade"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:fear-the-dark",
+    "name": "Fear the Dark",
+    "category": "talent",
+    "requirements": "50 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadowcaster"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:fishman",
+    "name": "Fishman",
+    "category": "talent",
+    "requirements": "None",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Fish"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:gourmand",
+    "name": "Gourmand",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 5",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:grasp-on-reality",
+    "name": "Grasp on Reality",
+    "category": "talent",
+    "requirements": "25 Fortitude, 5 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Sturdy Resolve"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:heavy-haul",
+    "name": "Heavy Haul",
+    "category": "talent",
+    "requirements": "15 Strength",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:impervious-slumber",
+    "name": "Impervious Slumber",
+    "category": "talent",
+    "requirements": "35 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Meditative Trance"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:kick-off",
+    "name": "Kick Off",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Acrobat"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:knuckle-guard",
+    "name": "Knuckle Guard",
+    "category": "talent",
+    "requirements": "25 Strength, 55 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bulwark"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:lasting-sorrow",
+    "name": "Lasting Sorrow",
+    "category": "talent",
+    "requirements": "50 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadowcaster"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:lightweight",
+    "name": "Lightweight",
+    "category": "talent",
+    "requirements": "None",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Natural Armor"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:lowstride",
+    "name": "Lowstride",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Assassin"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:martyr",
+    "name": "Martyr",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 3",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:matador",
+    "name": "Matador",
+    "category": "talent",
+    "requirements": "20 Strength, 5 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Weapon Master"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:moving-fortress",
+    "name": "Moving Fortress",
+    "category": "talent",
+    "requirements": "5 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Bastion"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:observation",
+    "name": "Observation",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Leaf in the Wind"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:padded-armor",
+    "name": "Padded Armor",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 8",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Natural Armor"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:pickpocket",
+    "name": "Pickpocket",
+    "category": "talent",
+    "requirements": "5 Agility, 10 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Thief"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:polite-awakening",
+    "name": "Polite Awakening",
+    "category": "talent",
+    "requirements": "None",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:precise-swing",
+    "name": "Precise Swing",
+    "category": "talent",
+    "requirements": "25 Strength, 15 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:ready-or-not",
+    "name": "Ready or Not",
+    "category": "talent",
+    "requirements": "20 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:replenishing-knockout",
+    "name": "Replenishing Knockout",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 3",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Miscellaneous"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:risky-moves",
+    "name": "Risky Moves",
+    "category": "talent",
+    "requirements": "25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Butterfly"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:robber-baron",
+    "name": "Robber Baron",
+    "category": "talent",
+    "requirements": "None",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Escape Artist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:safety-dance",
+    "name": "Safety Dance",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Leaf in the Wind"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:scaredy-cat",
+    "name": "Scaredy Cat",
+    "category": "talent",
+    "requirements": "5 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Alley Cat"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:sightless-still",
+    "name": "Sightless Still",
+    "category": "talent",
+    "requirements": "30 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadowcaster"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:singularity",
+    "name": "Singularity",
+    "category": "talent",
+    "requirements": "40 Shadowcast",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Shadowcaster"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:speed-emission",
+    "name": "Speed Emission",
+    "category": "talent",
+    "requirements": "25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Nimble Blade"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:spine-cutter",
+    "name": "Spine Cutter",
+    "category": "talent",
+    "requirements": "20 Strength, 25 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:spinning-swordsman",
+    "name": "Spinning Swordsman",
+    "category": "talent",
+    "requirements": "20 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vigil Swordsman"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:stay-of-execution",
+    "name": "Stay of Execution",
+    "category": "talent",
+    "requirements": "25 Willpower // 25 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Liberator"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:steady-footing",
+    "name": "Steady Footing",
+    "category": "talent",
+    "requirements": "10 Strength, 10 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Acrobat"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:strong-stern",
+    "name": "Strong Stern",
+    "category": "talent",
+    "requirements": "15 Strength, 25 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Duelist"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:sunken-predator",
+    "name": "Sunken Predator",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 11",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Apex Predator"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:swift-rebound",
+    "name": "Swift Rebound",
+    "category": "talent",
+    "requirements": "15 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Butterfly"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:termite",
+    "name": "Termite",
+    "category": "talent",
+    "requirements": "20 Fortitude, 10 Willpower",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Survival Kit"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:thresher-claws",
+    "name": "Thresher Claws",
+    "category": "talent",
+    "requirements": "[Power](Power.md) 13",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Marauder"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:time-to-go",
+    "name": "Time To Go",
+    "category": "talent",
+    "requirements": "5 Agility",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Acrobat"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:to-the-finish",
+    "name": "To The Finish",
+    "category": "talent",
+    "requirements": "50 Fortitude",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Freak of Nature"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:vow-of-mastery",
+    "name": "Vow of Mastery",
+    "category": "talent",
+    "requirements": "20 Charisma",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Vow of Mastery"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "talent:wyvern-s-claw",
+    "name": "Wyvern's Claw",
+    "category": "talent",
+    "requirements": "15 Strength, 25 Weapon (25 Light // 25 Medium // 25 Heavy)",
+    "source": {
+      "title": "Talents",
+      "url": "https://deepwoken.fandom.com/wiki/Talents",
+      "path": "index/Talents.md",
+      "revision": 235773,
+      "license": "CC BY-SA 3.0 (content derived from the Deepwoken Wiki)",
+      "section": "Aerial Dancer"
+    },
+    "status": "PASS"
+  }
+]

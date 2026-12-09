@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "code": "NETWORK_DNS_BLOCKED",
+  "phase": "navigate",
+  "retryable": true,
+  "elapsed_ms": 1388,
+  "ai_calls": 0,
+  "process_ms": 1680
+}

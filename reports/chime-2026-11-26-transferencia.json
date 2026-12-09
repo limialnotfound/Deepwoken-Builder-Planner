@@ -1,0 +1,329 @@
+{
+  "date": "2026-11-26",
+  "selected_variant": {
+    "json": "C:\\Users\\User\\Documents\\DeepwokenCodex\\builds\\pvp\\umbra-duelist-chime-1v1-revisada-2026-11-26-3.json",
+    "markdown": "C:\\Users\\User\\Documents\\DeepwokenCodex\\builds\\pvp\\umbra-duelist-chime-1v1-revisada-2026-11-26-3.md",
+    "validation": "C:\\Users\\User\\Documents\\DeepwokenCodex\\builds\\pvp\\umbra-duelist-chime-1v1-revisada-2026-11-26-3.validation.json",
+    "knowledge_version": "s1-2ad133d0b7c3ff862779"
+  },
+  "knowledge_version": "s1-2ad133d0b7c3ff862779",
+  "source_commit": "d8cae9eaba4b9225476a52bd4b85774747f4af0f",
+  "local_validation": {
+    "state": "UNVERIFIED",
+    "counts": {
+      "PASS": 301,
+      "FAIL": 0,
+      "UNKNOWN": 11,
+      "WARNING": 2
+    },
+    "executed_cli_exit_code": 4,
+    "combat_tested": false,
+    "meta_proven": false
+  },
+  "builder": {
+    "url": "https://deepwoken.co/builder",
+    "observed_account": "[conta removida]",
+    "required_visibility": "private",
+    "visibility_confirmed": false,
+    "status": "BLOCKED_PRIVACY",
+    "saved_build_url": null,
+    "saved": false,
+    "published": false,
+    "observed_controls": [
+      "Save & share",
+      "Save & get share link",
+      "Download JSON",
+      "Export image"
+    ],
+    "settings_checked": true,
+    "reason": "Nenhuma opção explícita de privacidade no salvamento, descrição ou Settings; não salvar com visibilidade desconhecida."
+  },
+  "configuration": {
+    "name": "Umbra Duelist - Chime 1v1 - Revisada 2026-11-26",
+    "race": "Khan",
+    "origin": "Castaway",
+    "mode": "Pathfinder",
+    "power": 20,
+    "oath": "Oath: Bladeharper",
+    "attunements": [
+      "Shadowcast"
+    ],
+    "weapon": "Shattered Katana",
+    "enchantment": "Detonation",
+    "armor": "Black Diver",
+    "murmur": "Ardour",
+    "resonance": null,
+    "traits": {
+      "Vitality": 6,
+      "Proficiency": 3,
+      "Erudition": 3
+    },
+    "boons": [
+      "Scrapper",
+      "Steadfast"
+    ],
+    "flaws": [
+      "Squeamish",
+      "Obvious"
+    ]
+  },
+  "attributes": {
+    "initial": {
+      "Strength": 3,
+      "Fortitude": 0,
+      "Agility": 17,
+      "Intelligence": 0,
+      "Willpower": 0,
+      "Charisma": 0,
+      "Light Weapon": 0,
+      "Medium Weapon": 0,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 10,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "pre": {
+      "Strength": 4,
+      "Fortitude": 90,
+      "Agility": 40,
+      "Intelligence": 0,
+      "Willpower": 30,
+      "Charisma": 1,
+      "Light Weapon": 0,
+      "Medium Weapon": 1,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 11,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "post_estimated": {
+      "Strength": 18,
+      "Fortitude": 65,
+      "Agility": 18,
+      "Intelligence": 0,
+      "Willpower": 18,
+      "Charisma": 18,
+      "Light Weapon": 0,
+      "Medium Weapon": 18,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 18,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    },
+    "final": {
+      "Strength": 25,
+      "Fortitude": 67,
+      "Agility": 25,
+      "Intelligence": 0,
+      "Willpower": 18,
+      "Charisma": 25,
+      "Light Weapon": 0,
+      "Medium Weapon": 90,
+      "Heavy Weapon": 0,
+      "Flamecharm": 0,
+      "Frostdraw": 0,
+      "Thundercall": 0,
+      "Galebreathe": 0,
+      "Shadowcast": 80,
+      "Ironsing": 0,
+      "Bloodrend": 0
+    }
+  },
+  "talents": {
+    "pre_planned": [
+      "Battle Tendency",
+      "Braced Collapse",
+      "Martyr",
+      "Moving Fortress",
+      "Old Habits Die Hard",
+      "Perseverance",
+      "Risky Moves",
+      "Scaredy Cat",
+      "Swift Rebound",
+      "Evasive Expert",
+      "Reinforced Armor",
+      "Ghost",
+      "Disbelief",
+      "Grasp on Reality"
+    ],
+    "post_planned": [
+      "Carnivore",
+      "Charismatic Cast",
+      "Dark God",
+      "Dark Hours",
+      "Endurance Runner",
+      "Exoskeleton",
+      "Fear the Dark",
+      "Precise Swing",
+      "Singularity",
+      "_Speed Demon_",
+      "Spine Cutter",
+      "To The Finish",
+      "Ready or Not",
+      "Dark Rift",
+      "Dark Synergy",
+      "Grand Feast",
+      "Tough Love",
+      "Thresher Claws",
+      "Wyvern's Claw",
+      "Defensive Reprisal",
+      "Down to your Level",
+      "Blade Dancer",
+      "Fast Blade",
+      "Speed Emission",
+      "Matador",
+      "Armor Conserver",
+      "Padded Armor",
+      "Concussion",
+      "Lasting Sorrow",
+      "Shadow Overflow",
+      "talent:bulldozer",
+      "talent:going-nowhere",
+      "Steady Footing",
+      "Champion's Regalia",
+      "Strong Stern",
+      "Termite"
+    ],
+    "oath_quest_planned": [
+      "Lithe Step",
+      "Soaring Storm",
+      "Untouchable",
+      "Float Like a Butterfly",
+      "Reveal"
+    ],
+    "guaranteed_rolls": false
+  },
+  "mantras": {
+    "structured": [
+      {
+        "name": "Shadow Gun",
+        "target_level": 5,
+        "gems": [
+          "Blue Gem"
+        ]
+      },
+      {
+        "name": "Shadow Eruption",
+        "target_level": 5,
+        "gems": [
+          "Blue Gem"
+        ]
+      },
+      {
+        "name": "Rising Shadow",
+        "target_level": 5,
+        "gems": [
+          "Bloodless Gem"
+        ]
+      },
+      {
+        "name": "Shadow Assault",
+        "target_level": 5,
+        "gems": [
+          "Blue Gem"
+        ]
+      },
+      {
+        "name": "Reinforce",
+        "target_level": 4,
+        "gems": [
+          "Blue Gem"
+        ]
+      }
+    ],
+    "oath_quest_planned": [
+      "Palm Strike",
+      "Decimate"
+    ],
+    "slots": {
+      "combat": {
+        "used": 5,
+        "capacity": 6
+      },
+      "mobility": {
+        "used": 1,
+        "capacity": 1
+      },
+      "support": {
+        "used": 1,
+        "capacity": 1
+      },
+      "wildcard": {
+        "used": 0,
+        "capacity": 1
+      }
+    },
+    "optional_regular_modifiers": {
+      "Shadow Assault": {
+        "Perfect Lens": 1
+      },
+      "Shadow Eruption": {
+        "Cloudstone": 1
+      }
+    }
+  },
+  "equipment": {
+    "slots": {
+      "Head": "Aegis of Enmity",
+      "Arms": "Bastions of Enmity",
+      "Legs": "Wartreads of Enmity",
+      "Face": "Hivelord Mask",
+      "Torso": "Warmaster's Medallion",
+      "Earrings": "Dark Pearls",
+      "Ring 1": "Moon Ring",
+      "Ring 2": "Waning Ring",
+      "Ring 3": "Dawnfist's Ring",
+      "Ring 4": "Maestro's Ring"
+    },
+    "armor_enchants_planned": {
+      "Head": "Drowned",
+      "Arms": "Entanglement",
+      "Legs": "Multiplicity"
+    },
+    "quality_targets": {
+      "Head": 3,
+      "Arms": 3,
+      "Legs": 3,
+      "Face": 2,
+      "Torso": 2,
+      "Earrings": 2,
+      "Ring 1": 2,
+      "Ring 2": 2,
+      "Ring 3": 2,
+      "Ring 4": 2
+    },
+    "actual_rolls_known": false
+  },
+  "supplement": "C:\\Users\\User\\Documents\\DeepwokenCodex\\reports\\chime-2026-11-26-guia.md",
+  "warnings": [
+    "UNVERIFIED: planejamento, não personagem existente nem build testada em combate.",
+    "Shrine: modelo efetivo estima 18/65/18/0/18/18/18 MED/18 SDW; a alternativa racial difere. Conferir a prévia em jogo.",
+    "A redução de PEN recebida de Reinforced Armor é 11,6% com 67 Fortitude, não 30%; Ghost dura aproximadamente 1,0005s com 25 Agility.",
+    "Ghost, Risky Moves e Dark Rift podem ativar juntos: não somar durações ou tratá-los como três esquivas independentes.",
+    "Fortitude Unbound antes do Shrine; Medium Weapon e Shadowcast Unbound após, conforme rota. Nenhuma quest foi marcada como concluída.",
+    "Palm Strike e Decimate são planejados como dois Combat Mantras do Oath; não constam do campo mantras porque o índice não contém essas entidades. Auditar no complemento.",
+    "Perfect Lens x1 em Shadow Assault e Cloudstone x1 em Shadow Eruption são ajustes opcionais conferidos no Markdown, sem representação estruturada; manter variante base sem eles se Ether for insuficiente.",
+    "Pips, estrelas, slots e níveis de Mantras foram auditados manualmente. O validador não simula dano real nem todas essas combinações.",
+    "Save privado bloqueado: conta [conta removida] confirmada, menu oferece Save & get share link, sem opção explícita de privacidade no salvamento ou Settings. Nada salvo/publicado no site.",
+    "Conditioned Runner foi excluído: Talents rev. 235773 o marca como bugado. Não contar sua redução de dano. Ready or Not é apenas proteção condicional de abertura.",
+    "Enchants de equipamento planejados: Drowned em Head, Entanglement em Arms e Multiplicity em Legs. Não repetir o mesmo enchant. A CLI só representa o enchant da arma; ver auditoria manual no complemento.",
+    "Moon Ring e Waning Ring priorizam pips de HP/Ether. Dawnfist's Ring e Maestro's Ring sofrem redução de eficácia por usar dois Scaling Rings; não somar duas contribuições integrais de 1,2 scaling."
+  ],
+  "supersedes": [
+    "C:\\Users\\User\\Documents\\DeepwokenCodex\\builds\\pvp\\umbra-duelist-chime-1v1-revisada-2026-11-26.json",
+    "C:\\Users\\User\\Documents\\DeepwokenCodex\\builds\\pvp\\umbra-duelist-chime-1v1-revisada-2026-11-26-2.json"
+  ],
+  "description_for_builder": "Planejamento teórico Chime 1v1; UNVERIFIED, sem testes de combate. 330 pontos efetivos; 315 manuais +10 Shadowcast inicial +5 Khan. Shrine P10 estimado e 10 Knowledge; não confirmar quests inexistentes. 14 cartas pré/36 pós; conferir prévia, Unbound, cartas e três vitórias de Bladeharper. RA final 11,6%; Ghost ~1s; Dark Rift não soma janelas independentes. 5 Combat/1 Mobility/1 Support, dois Mantras do Oath incluídos no complemento. Enchants distintos: Drowned/Entanglement/Multiplicity. Equipamentos e pips são metas, não drops garantidos. Base s1-2ad133d0b7c3ff862779; revisões e referências completas no guia. Privado somente; publicação não autorizada."
+}

@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "code": "AUTH_REQUIRED",
+  "phase": "navigate",
+  "retryable": true,
+  "elapsed_ms": 1835,
+  "ai_calls": 0,
+  "process_ms": 2148
+}
